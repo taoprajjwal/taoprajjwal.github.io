@@ -4,7 +4,7 @@ A Quarto website at <https://taoprajjwal.github.io>. Uses only Quarto's built-in
 
 ## Structure
 
-- `index.qmd`: short introduction and three latest blog articles.
+- `index.qmd`: introduction, publications, social links and three latest blog articles.
 - `blog.qmd`: the ten eligible articles imported from the separate Notion blog, sorted by their original dates. Each article has its own `posts/<slug>/index.qmd`, with local images beside it. The Photos entry and the two 2026 research entries are excluded.
 - `research.qmd`: **Research, etc.**, with separate built-in listings for papers and miscellaneous reports.
 - `research/papers/<slug>/index.qmd`: one page per paper, with bibliographic information from Google Scholar and paper/PDF/resource links. Add project descriptions, figures and further resources directly to these pages. Polyphony's supplement is linked under the paper.

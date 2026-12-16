@@ -1,5 +1,5 @@
 ---
-title: "Prajjwal Bhattarai"
+title: "Hi!"
 image: profile.jpg
 image-alt: "Portrait of Prajjwal Bhattarai"
 about:
@@ -8,27 +8,39 @@ about:
   image-shape: rounded
   image-width: 12em
 listing:
-  id: recent-writing
-  contents: posts
-  sort: "date desc"
-  type: default
-  fields: [date, title, description]
-  max-items: 3
-  date-format: "MMM YYYY"
-  categories: false
-  page-size: 3
+  - id: home-publications
+    contents: research/papers
+    sort: "date desc"
+    type: default
+    fields: [date, title, description]
+    date-format: "YYYY"
+    categories: false
+  - id: recent-writing
+    contents: posts
+    sort: "date desc"
+    type: default
+    fields: [date, title, description]
+    max-items: 3
+    date-format: "MMM YYYY"
+    categories: false
+    page-size: 3
 page-layout: full
 ---
 
 ::: {#intro}
-I work on machine learning, representation geometry, and language models.
+I’m a third year Computer Science PhD student at New York University, advised by [Professor Tuka Alhanai](https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/tuka-waddah-alhanai.html). I am supported by [NYUAD Global PhD Fellowship in Computer Science](https://nyuad.nyu.edu/en/academics/graduate/global-phd-student-fellowship-in-computer-science.html).
 
-[Research, etc.](research.qmd) · [Blog](blog.qmd) · [GitHub](https://github.com/taoprajjwal) · [Scholar](https://scholar.google.com/citations?user=NFX0K7sAAAAJ)
+I work on interpretability in language models!
+
+[Twitter](https://x.com/taoprajjwal) · [Bluesky](https://bsky.app/profile/taoprajjwal.bsky.social)
 :::
 
-## Research, etc.
+## Publications
 
-[Papers, reports, and miscellaneous projects](research.qmd) — work on language models, representational alignment, and more.
+[Google Scholar](https://scholar.google.com/citations?user=NFX0K7sAAAAJ&hl=en)
+
+::: {#home-publications}
+:::
 
 ## Latest writing
 
