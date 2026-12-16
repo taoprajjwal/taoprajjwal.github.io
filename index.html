@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Prajjwal Bhattarai</title>
+<title>Hi! – Prajjwal Bhattarai</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -76,6 +76,28 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-home-publications .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-home-publications'] = new List('listing-home-publications', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-recent-writing .list');
@@ -190,14 +212,15 @@ window.Quarto = {
     <div class="entity-contents">
       <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Prajjwal Bhattarai</h1>
+<h1 class="title">Hi!</h1>
 </div>
 <div class="quarto-title-meta column-page">
   </div>
 </header> 
       <div class="about-contents"><div id="intro">
-<p>I work on machine learning, representation geometry, and language models.</p>
-<p><a href="./research.html">Research, etc.</a> · <a href="./blog.html">Blog</a> · <a href="https://github.com/taoprajjwal">GitHub</a> · <a href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ">Scholar</a></p>
+<p>I’m a third year Computer Science PhD student at New York University, advised by <a href="https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/tuka-waddah-alhanai.html">Professor Tuka Alhanai</a>. I am supported by <a href="https://nyuad.nyu.edu/en/academics/graduate/global-phd-student-fellowship-in-computer-science.html">NYUAD Global PhD Fellowship in Computer Science</a>.</p>
+<p>I work on interpretability in language models!</p>
+<p><a href="https://x.com/taoprajjwal">Twitter</a> · <a href="https://bsky.app/profile/taoprajjwal.bsky.social">Bluesky</a></p>
 </div></div>
     </div>
     <img src="profile.jpg" alt="Portrait of Prajjwal Bhattarai" class="about-image
@@ -205,15 +228,115 @@ window.Quarto = {
   </div>
 </div>
 
-<section id="research-etc." class="level2">
-<h2 data-anchor-id="research-etc.">Research, etc.</h2>
-<p><a href="./research.html">Papers, reports, and miscellaneous projects</a> — work on language models, representational alignment, and more.</p>
+<section id="publications" class="level2">
+<h2 data-anchor-id="publications">Publications</h2>
+<p><a href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ&amp;hl=en">Google Scholar</a></p>
+<div id="listing-home-publications" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1796601600000" data-listing-file-modified-sort="1797423688741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/papers/feature-recovery-personas/index.html" class="no-external-icon">Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas</a>
+</h3>
+<div class="listing-description">
+<a href="./research/papers/feature-recovery-personas/index.html" class="no-external-icon">
+<p>Prajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2612.10211</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./research/papers/feature-recovery-personas/index.html" class="no-external-icon">
+<div class="listing-date">
+2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1793491200000" data-listing-file-modified-sort="1797423688741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="58">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/papers/signatures-of-steerability/index.html" class="no-external-icon">Signatures of steerability in activation space of language models</a>
+</h3>
+<div class="listing-description">
+<a href="./research/papers/signatures-of-steerability/index.html" class="no-external-icon">
+<p>Prajjwal Bhattarai, Tuka Alhanai. IJCNLP–AACL 2026 · Short Papers</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./research/papers/signatures-of-steerability/index.html" class="no-external-icon">
+<div class="listing-date">
+2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1780012800000" data-listing-file-modified-sort="1797423688741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/papers/polyphony/index.html" class="no-external-icon">Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning</a>
+</h3>
+<div class="listing-description">
+<a href="./research/papers/polyphony/index.html" class="no-external-icon">
+<p>Hao Zheng, Hu Wang, Tiantian Zheng, Prajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2605.31115</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./research/papers/polyphony/index.html" class="no-external-icon">
+<div class="listing-date">
+2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1758931200000" data-listing-file-modified-sort="1797423688741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="35">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/papers/geometry-aware-distillation/index.html" class="no-external-icon">Knowledge distillation through geometry-aware representational alignment</a>
+</h3>
+<div class="listing-description">
+<a href="./research/papers/geometry-aware-distillation/index.html" class="no-external-icon">
+<p>Prajjwal Bhattarai, Mohammad Amjad, Dmytro Zhylko, Tuka Alhanai. arXiv preprint arXiv:2509.25253</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./research/papers/geometry-aware-distillation/index.html" class="no-external-icon">
+<div class="listing-date">
+2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1655683200000" data-listing-file-modified-sort="1797423688741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="39">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./research/papers/open-source-research-impact/index.html" class="no-external-icon">Open-source code repository attributes predict impact of computer science research</a>
+</h3>
+<div class="listing-description">
+<a href="./research/papers/open-source-research-impact/index.html" class="no-external-icon">
+<p>Prajjwal Bhattarai, Mohammed Ghassemi, Tuka Alhanai. JCDL 2022</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./research/papers/open-source-research-impact/index.html" class="no-external-icon">
+<div class="listing-date">
+2022
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 <section id="latest-writing" class="level2">
 <h2 data-anchor-id="latest-writing">Latest writing</h2>
 <div id="listing-recent-writing" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="cmFuZG9t" data-listing-date-sort="1731196800000" data-listing-file-modified-sort="1797422435396" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="868">
+<div class="quarto-post image-right" data-index="0" data-categories="cmFuZG9t" data-listing-date-sort="1731196800000" data-listing-file-modified-sort="1797423688732" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="868">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/reviewing-beans/index.html" class="no-external-icon">Reviewing beans</a>
@@ -232,7 +355,7 @@ Nov 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bXVzaWM=" data-listing-date-sort="1703721600000" data-listing-file-modified-sort="1797422435346" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="664">
+<div class="quarto-post image-right" data-index="1" data-categories="bXVzaWM=" data-listing-date-sort="1703721600000" data-listing-file-modified-sort="1797423688696" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="664">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/favorite-albums-2023/index.html" class="no-external-icon">Favorite albums of 2023</a>
@@ -251,7 +374,7 @@ Dec 2023
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="bXVzaWM=" data-listing-date-sort="1672012800000" data-listing-file-modified-sort="1797422435337" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="505">
+<div class="quarto-post image-right" data-index="2" data-categories="bXVzaWM=" data-listing-date-sort="1672012800000" data-listing-file-modified-sort="1797423688689" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="505">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/best-music-2022/index.html" class="no-external-icon">Best music of 2022</a>
