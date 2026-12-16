@@ -1,0 +1,22 @@
+---
+title: "Prajjwal Bhattarai"
+image: profile.jpg
+image-alt: "Portrait of Prajjwal Bhattarai"
+about:
+  template: jolla
+  image-shape: round
+  image-width: 9em
+  links:
+    - text: Blog
+      href: blog.qmd
+    - text: Artifacts
+      href: artifacts.qmd
+    - icon: github
+      text: GitHub
+      href: https://github.com/taoprajjwal
+    - icon: mortarboard
+      text: Scholar
+      href: https://scholar.google.com/citations?user=NFX0K7sAAAAJ
+---
+
+Machine learning, representation geometry, and signal processing.

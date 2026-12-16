@@ -1,0 +1,16 @@
+---
+title: "Classifying EEG using shape measures"
+description: "Exploring representational measures for classifying EEG signals."
+date: 2026-12-16
+categories: ["signal processing"]
+---
+
+## Background
+
+Instead of intermediary representations of neural networks, which is my main research focus, in this project I experimented with representational measures for neural signals. The core idea here is to use the metric properties of shape metrics for classifying EEG signals using simple clustering and regression models. While this line of analysis has been done for individual neural signals, we wanted to explore how noisier and lower resolution signals like EEG would handle a similar analysis. The full project report can be found below!
+
+## Report
+
+[Read the full report (PDF)](report.pdf)
+
+*Originally shared on Notion; migrated here on 16 December 2026.*

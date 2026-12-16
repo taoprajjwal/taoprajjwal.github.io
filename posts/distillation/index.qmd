@@ -1,0 +1,16 @@
+---
+title: "Representational Geometry Aware Knowledge Distillation"
+description: "Combining shape metrics and KL divergence for knowledge distillation."
+date: 2026-12-16
+categories: ["representation geometry"]
+---
+
+## Background
+
+The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in [Williams, et al.](https://openreview.net/forum?id=L9JM-pxQOl). To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!
+
+## Report
+
+[Read the full report (PDF)](report.pdf)
+
+*Originally shared on Notion; migrated here on 16 December 2026.*

@@ -1,0 +1,39 @@
+---
+title: "Hello, world"
+description: "A starter post showing equations, captions and side-by-side figures."
+date: 2026-12-16
+categories: [notes]
+image: figure.svg
+image-alt: "An illustrative curve with a shaded region"
+draft: true
+---
+
+This is a starter post for the new blog. Its figures illustrate the layout rather than research results. Replace this folder with the first real post when you're ready.
+
+## Equations
+
+Inline math works directly in Markdown: $\langle v, h \rangle$.
+
+$$
+\hat{v} = \frac{1}{n}\sum_{i=1}^{n} \left(h_i^{+} - h_i^{-}\right)
+$$ {#eq-dim}
+
+Quarto also handles cross-references, as in @eq-dim.
+
+## A captioned figure
+
+![An illustrative curve with a shaded region.](figure.svg){#fig-main width=85% fig-alt="A smooth blue curve with a light blue shaded area beneath it."}
+
+@fig-main is a static SVG stored next to this post. PNG figures work in the same way.
+
+## Side-by-side figures
+
+::: {#fig-panels layout-ncol=2}
+![First illustration.](a.svg){#fig-first fig-alt="A blue curve that rises and then falls."}
+
+![Second illustration.](b.svg){#fig-second fig-alt="An orange curve that falls and then rises."}
+
+Two illustrative panels, arranged using Quarto's built-in figure layout.
+:::
+
+Keep model code in the research repository and copy exported PNG or SVG figures into the post folder. No model code runs when this site builds.
