@@ -15,23 +15,21 @@ The preparation environment has Quarto at `/Users/pb2276/.local/opt/quarto-1.11.
 
 `index.qmd` contains the minimal home page, `profile.jpg` is the portrait, `blog.qmd` lists posts, and `artifacts.qmd` links the local reports and poster. The four former Notion pages are now blog posts, each with the original introduction and its original PDF report next to the source file. Dates explicitly mark the migration rather than claiming original publication dates. The portrait, introductions and reports come from the existing public Notion site, with permission. The home page intentionally omits the longer bio and research background.
 
-## First publish: replace the redirect
+## Publish
 
-The existing `gh-pages` branch contains the Notion redirect; the first Quarto publish will replace its generated contents. Its prior history remains in Git.
+GitHub Pages serves the generated site from `gh-pages`. A push to `main` triggers **Quarto Publish**, which renders the source and updates that branch. Generated files stay out of the source branch. `_publish.yml` records the verified GitHub Pages destination after the first successful local publish.
 
-1. Ensure Git has push access to `taoprajjwal/taoprajjwal.github.io`. This checkout uses the existing authenticated SSH remote.
-2. Commit the source changes, then run the first publish from this directory:
+The first publish replaced the Notion redirect on 16 December 2026 using the existing authenticated SSH remote. The old redirect and previous generated site remain in Git history (`f23ddc0` on `gh-pages`).
 
-   ```sh
-   quarto publish gh-pages --no-browser
-   ```
+For a manual publish, run:
 
-3. Commit `_publish.yml`, which Quarto generates after a successful first publish. The publish Action needs this file.
-4. In [Settings → Pages](https://github.com/taoprajjwal/taoprajjwal.github.io/settings/pages), select **Deploy from a branch**, **gh-pages**, **/ (root)**. The old site already uses `gh-pages`; verify this setting.
-5. Ensure Actions are enabled. The workflow grants its job `contents: write`. If repository or organisation policy restricts this, allow the workflow's required write permission in [Settings → Actions → General](https://github.com/taoprajjwal/taoprajjwal.github.io/settings/actions).
-6. Push the source branch and merge it into `main`. A push to `main` triggers **Quarto Publish**. Verify the run succeeds and the live home page stays at `https://taoprajjwal.github.io` instead of redirecting to Notion.
+```sh
+quarto publish gh-pages --no-browser
+```
 
-These steps follow [Quarto's GitHub Pages guide](https://quarto.org/docs/publishing/github-pages.html).
+The [Actions page](https://github.com/taoprajjwal/taoprajjwal.github.io/actions) shows builds. Repository [Pages settings](https://github.com/taoprajjwal/taoprajjwal.github.io/settings/pages) should use **Deploy from a branch**, **gh-pages**, **/ (root)**. The publish job declares its required `contents: write` permission.
+
+See [Quarto's GitHub Pages guide](https://quarto.org/docs/publishing/github-pages.html) for more.
 
 ## Write a post
 
