@@ -1,11 +1,46 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/posts/reviewing-beans/index.html",
+      "/posts/favorite-albums-2023/index.html",
+      "/posts/best-music-2022/index.html",
+      "/posts/politics-of-oil-nepal/index.html",
+      "/posts/ai-research/index.html",
+      "/posts/best-albums-2021/index.html",
+      "/posts/augustus-prima-porta/index.html",
+      "/posts/pca-sports/index.html",
+      "/posts/favorite-albums-2020/index.html",
+      "/posts/nba-visualization/index.html"
+    ]
+  },
+  {
+    "listing": "/research.html",
+    "items": [
+      "/research/papers/feature-recovery-personas/index.html",
+      "/research/papers/signatures-of-steerability/index.html",
+      "/research/papers/polyphony/index.html",
+      "/research/papers/geometry-aware-distillation/index.html",
+      "/research/papers/open-source-research-impact/index.html",
+      "/research/notes/eeg/index.html",
+      "/research/notes/leace/index.html",
+      "/research/notes/mathdl/index.html",
+      "/research/notes/distillation/index.html"
+    ]
+  },
+  {
     "listing": "/blog.html",
     "items": [
-      "/posts/mathdl/index.html",
-      "/posts/eeg/index.html",
-      "/posts/distillation/index.html",
-      "/posts/leace/index.html"
+      "/posts/reviewing-beans/index.html",
+      "/posts/favorite-albums-2023/index.html",
+      "/posts/best-music-2022/index.html",
+      "/posts/politics-of-oil-nepal/index.html",
+      "/posts/ai-research/index.html",
+      "/posts/best-albums-2021/index.html",
+      "/posts/augustus-prima-porta/index.html",
+      "/posts/pca-sports/index.html",
+      "/posts/favorite-albums-2020/index.html",
+      "/posts/nba-visualization/index.html"
     ]
   }
 ]

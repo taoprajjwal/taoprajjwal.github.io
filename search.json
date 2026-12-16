@@ -1,93 +1,359 @@
 [
   {
-    "objectID": "artifacts.html",
-    "href": "artifacts.html",
-    "title": "Artifacts",
+    "objectID": "research/papers/geometry-aware-distillation/index.html",
+    "href": "research/papers/geometry-aware-distillation/index.html",
+    "title": "Knowledge distillation through geometry-aware representational alignment",
     "section": "",
-    "text": "Reports, notes, and a poster accompanying the blog posts.\n\nLEACE and fairness: report · poster · post\nMathematics of deep learning: report · post\nRepresentational geometry aware knowledge distillation: report · post\nClassifying EEG using shape measures: report · post"
+    "text": "PDF · Paper · Google Scholar\narXiv preprint arXiv:2509.25253.\nRelated: earlier class project and report."
+  },
+  {
+    "objectID": "research/papers/polyphony/index.html",
+    "href": "research/papers/polyphony/index.html",
+    "title": "Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning",
+    "section": "",
+    "text": "PDF · Paper · Google Scholar · Code · Supplementary material on Scholar\narXiv preprint arXiv:2605.31115."
+  },
+  {
+    "objectID": "research/papers/feature-recovery-personas/index.html",
+    "href": "research/papers/feature-recovery-personas/index.html",
+    "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+    "section": "",
+    "text": "PDF · Paper · Google Scholar\narXiv preprint arXiv:2612.10211."
+  },
+  {
+    "objectID": "research/notes/distillation/index.html",
+    "href": "research/notes/distillation/index.html",
+    "title": "Representational Geometry Aware Knowledge Distillation",
+    "section": "",
+    "text": "The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in Williams, et al.. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!"
+  },
+  {
+    "objectID": "research/notes/distillation/index.html#background",
+    "href": "research/notes/distillation/index.html#background",
+    "title": "Representational Geometry Aware Knowledge Distillation",
+    "section": "",
+    "text": "The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in Williams, et al.. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!"
+  },
+  {
+    "objectID": "research/notes/distillation/index.html#report",
+    "href": "research/notes/distillation/index.html#report",
+    "title": "Representational Geometry Aware Knowledge Distillation",
+    "section": "Report",
+    "text": "Report\nRead the full report (PDF)"
+  },
+  {
+    "objectID": "research/notes/distillation/index.html#related-paper",
+    "href": "research/notes/distillation/index.html#related-paper",
+    "title": "Representational Geometry Aware Knowledge Distillation",
+    "section": "Related paper",
+    "text": "Related paper\nKnowledge distillation through geometry-aware representational alignment."
+  },
+  {
+    "objectID": "research/notes/mathdl/index.html",
+    "href": "research/notes/mathdl/index.html",
+    "title": "Notes on Generalization under infinite width regimes",
+    "section": "",
+    "text": "A short(ish) report on a few ways generalization bounds have been computed under a 2-layer ReLU neural network under the infinite width limit, and the Neural Tangent Kernel parameterization (lazy regime). Some discussion of works that use the mean-field parameterization towards the end. Work done as a part of the Mathematics of Deep Learning class at NYU Courant."
+  },
+  {
+    "objectID": "research/notes/mathdl/index.html#report",
+    "href": "research/notes/mathdl/index.html#report",
+    "title": "Notes on Generalization under infinite width regimes",
+    "section": "Report",
+    "text": "Report\nRead the full report (PDF)"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Prajjwal Bhattarai",
     "section": "",
-    "text": "Machine learning, representation geometry, and signal processing."
+    "text": "I work on machine learning, representation geometry, and language models.\nResearch, etc. · Blog · GitHub · Scholar"
   },
   {
-    "objectID": "posts/leace/index.html",
-    "href": "posts/leace/index.html",
-    "title": "How good is LEACE for fairness",
+    "objectID": "index.html#research-etc.",
+    "href": "index.html#research-etc.",
+    "title": "Prajjwal Bhattarai",
+    "section": "Research, etc.",
+    "text": "Research, etc.\nPapers, reports, and miscellaneous projects — work on language models, representational alignment, and more."
+  },
+  {
+    "objectID": "index.html#latest-writing",
+    "href": "index.html#latest-writing",
+    "title": "Prajjwal Bhattarai",
+    "section": "Latest writing",
+    "text": "Latest writing\n\n\n\n\n\nReviewing beans\n\n\n\nThe beans I consume, how I brew them, and my thoughts on each.\n\n\n\n\n\n\nNov 2024\n\n\n\n\n\n\n\nFavorite albums of 2023\n\n\n\nMy favorite albums of 2023, with a few honorable mentions.\n\n\n\n\n\n\nDec 2023\n\n\n\n\n\n\n\nBest music of 2022\n\n\n\nMy favorite music of 2022, including some Nepali releases.\n\n\n\n\n\n\nDec 2022\n\n\n\n\n\nNo matching items\n\nBrowse all articles →"
+  },
+  {
+    "objectID": "posts/ai-research/index.html",
+    "href": "posts/ai-research/index.html",
+    "title": "I wrote about AI research",
     "section": "",
-    "text": "A report written as a part of the Fair & Ethical Machine Learning class at NYU Courant. LEACE (Belrose, et al.) proposed a closed form linear optimization problem that does not require any gradient computations for debiasing model embeddings across model types and sizes. Any closed-form methods are rare in today’s state of the art models, so we were interested in benchmarking LEACE, with a focus on debiasing results in a realistic natural language processing setting. We also wanted to focus on scenarios where debiasing needs to be done across multiple (intersectional) identity axes. We find that LEACE does a good job with the type of intersectional bias where groups are more distant than they should be, yet worse with the type of bias where groups are closer than they should be."
+    "text": "After four years of saying I’ll do it, I wrote a piece for the Gazelle, the student publication at NYU Abu Dhabi. In the article, I talk about and critique the current epistemology of research in deep learning and the problems it can cause. Give it a read!\nhttps://www.thegazelle.org/issue/228/ai-research-transparency-problem"
   },
   {
-    "objectID": "posts/leace/index.html#report-and-poster",
-    "href": "posts/leace/index.html#report-and-poster",
-    "title": "How good is LEACE for fairness",
-    "section": "Report and poster",
-    "text": "Report and poster\nRead the full report (PDF) · View the poster (PDF)\nOriginally shared on Notion; migrated here on 16 December 2026."
-  },
-  {
-    "objectID": "posts/eeg/index.html",
-    "href": "posts/eeg/index.html",
-    "title": "Classifying EEG using shape measures",
+    "objectID": "posts/best-albums-2021/index.html",
+    "href": "posts/best-albums-2021/index.html",
+    "title": "Best albums of 2021",
     "section": "",
-    "text": "Instead of intermediary representations of neural networks, which is my main research focus, in this project I experimented with representational measures for neural signals. The core idea here is to use the metric properties of shape metrics for classifying EEG signals using simple clustering and regression models. While this line of analysis has been done for individual neural signals, we wanted to explore how noisier and lower resolution signals like EEG would handle a similar analysis. The full project report can be found below!"
+    "text": "A lot of unexpected results, but the overlap between this and my top 10 is kinda cool to know. There be the top 10:"
   },
   {
-    "objectID": "posts/eeg/index.html#background",
-    "href": "posts/eeg/index.html#background",
-    "title": "Classifying EEG using shape measures",
+    "objectID": "posts/best-albums-2021/index.html#outcontroljoys---division",
+    "href": "posts/best-albums-2021/index.html#outcontroljoys---division",
+    "title": "Best albums of 2021",
+    "section": "10. OutControlJoys - Division",
+    "text": "10. OutControlJoys - Division\na nepali shoegaze band??? yes please! (i will agree that this is an absolute homer take)"
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#black-country-new-road---for-the-first-time",
+    "href": "posts/best-albums-2021/index.html#black-country-new-road---for-the-first-time",
+    "title": "Best albums of 2021",
+    "section": "9. Black Country, New Road - For the First Time",
+    "text": "9. Black Country, New Road - For the First Time\nbest kanye album of 2021."
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#spellling---the-turning-wheel",
+    "href": "posts/best-albums-2021/index.html#spellling---the-turning-wheel",
+    "title": "Best albums of 2021",
+    "section": "8. Spellling - The Turning Wheel",
+    "text": "8. Spellling - The Turning Wheel\nkate bush of our generation just dropped."
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#st.-vincent---daddys-home",
+    "href": "posts/best-albums-2021/index.html#st.-vincent---daddys-home",
+    "title": "Best albums of 2021",
+    "section": "7. St. Vincent - Daddy’s Home",
+    "text": "7. St. Vincent - Daddy’s Home\nthe only thing stopping me from becoming a talented musician was my dad not committing financial fraud and getting jail time."
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#cassandra-jenkins---an-overview-on-phenomenal-nature",
+    "href": "posts/best-albums-2021/index.html#cassandra-jenkins---an-overview-on-phenomenal-nature",
+    "title": "Best albums of 2021",
+    "section": "6. Cassandra Jenkins - An Overview On Phenomenal Nature",
+    "text": "6. Cassandra Jenkins - An Overview On Phenomenal Nature\ni fell asleep to this album (meant as a complement)"
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#shubh-saran---inglish",
+    "href": "posts/best-albums-2021/index.html#shubh-saran---inglish",
+    "title": "Best albums of 2021",
+    "section": "5. Shubh Saran - inglish",
+    "text": "5. Shubh Saran - inglish\ni knew the saxophone was a classical hindustani instrument."
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#wolf-alice---blue-weekend",
+    "href": "posts/best-albums-2021/index.html#wolf-alice---blue-weekend",
+    "title": "Best albums of 2021",
+    "section": "4. Wolf Alice - Blue Weekend",
+    "text": "4. Wolf Alice - Blue Weekend\nThey spent so much money making this album, yet it’s still good??"
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#mdou-moctar---afrique-victime",
+    "href": "posts/best-albums-2021/index.html#mdou-moctar---afrique-victime",
+    "title": "Best albums of 2021",
+    "section": "3. Mdou Moctar - Afrique Victime",
+    "text": "3. Mdou Moctar - Afrique Victime\ncolonialism is bad and mr. moctar can absolutely shred a guitar wow."
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#little-simz---sometimes-i-might-be-introvert",
+    "href": "posts/best-albums-2021/index.html#little-simz---sometimes-i-might-be-introvert",
+    "title": "Best albums of 2021",
+    "section": "2. Little Simz - Sometimes I Might Be Introvert",
+    "text": "2. Little Simz - Sometimes I Might Be Introvert\njokes on u simz, i’m always introvert 😎"
+  },
+  {
+    "objectID": "posts/best-albums-2021/index.html#black-midi---cavalcade",
+    "href": "posts/best-albums-2021/index.html#black-midi---cavalcade",
+    "title": "Best albums of 2021",
+    "section": "1. Black Midi - Cavalcade",
+    "text": "1. Black Midi - Cavalcade\nI like it when geordie greep says things."
+  },
+  {
+    "objectID": "posts/favorite-albums-2020/index.html",
+    "href": "posts/favorite-albums-2020/index.html",
+    "title": "My favorite albums of 2020",
     "section": "",
-    "text": "Instead of intermediary representations of neural networks, which is my main research focus, in this project I experimented with representational measures for neural signals. The core idea here is to use the metric properties of shape metrics for classifying EEG signals using simple clustering and regression models. While this line of analysis has been done for individual neural signals, we wanted to explore how noisier and lower resolution signals like EEG would handle a similar analysis. The full project report can be found below!"
+    "text": "I like to listen to songs. A collection of songs is usually called an album. This year, the year of our lord 2020, was a year indeed. Many news songs came out this year, some of them were even combined in an “album” format. I have seen a bunch of pretentious ppl and website make lists of what the best of this year was. They are all wrong. This is the one and only correct list, so please remember that any disagreement you have to this list is just wrong and invalid. I shall list below, 13 (cause 10 is too mainstream eww, also 13 is prime and is a happy number). Albums are thus.\n13. HAIM - Women in Music Part III\n12. Clipping - Visions of Bodies Being Burned\n11. 100 gec (and literally every other zoomer hyperpop artist) - 1000 gecs and the tree of clues\n10. Spillage Village - Spilligion\n9. Ichiko Aoba - Windswept Adan\n8. Denzel Curry & Kenny Beats - Unlocked\n7. Fleet Foxes - Shore\n6. Open Mike Eagle - Anime, Trauma and Divorce\n5. The Strokes - The New Abnormal\n4. Phoebe Bridgers - Punisher\n3. The Microphones - Microphones in 2020\n2. Run the Jewels - RTJ4\n1. Adrianne Lenker - songs/instrumentals"
   },
   {
-    "objectID": "posts/eeg/index.html#report",
-    "href": "posts/eeg/index.html#report",
-    "title": "Classifying EEG using shape measures",
-    "section": "Report",
-    "text": "Report\nRead the full report (PDF)\nOriginally shared on Notion; migrated here on 16 December 2026."
-  },
-  {
-    "objectID": "posts/mathdl/index.html",
-    "href": "posts/mathdl/index.html",
-    "title": "Notes on Generalization under infinite width regimes",
+    "objectID": "posts/politics-of-oil-nepal/index.html",
+    "href": "posts/politics-of-oil-nepal/index.html",
+    "title": "P(oil)itics of Nepal",
     "section": "",
-    "text": "A short(ish) report on a few ways generalization bounds have been computed under a 2-layer ReLU neural network under the infinite width limit, and the Neural Tangent Kernel parameterization (lazy regime). Some discussion of works that use the mean-field parameterization towards the end. Work done as a part of the Mathematics of Deep Learning class at NYU Courant."
+    "text": "A (short) research paper I wrote for a class delving into the history of the state-controlled oil monopoly in Nepal from the 1970s to the present, presented within the context of larger socio-political changes in the country.\nTucked between China and India, the two largest developing economies of the twenty-first century, Nepal, despite its important geo-strategical position, does not usually occupy a significant space in the global geopolitical discourse. Nepal’s status as a modern nation state can be traced back to the eighteenth century, where a small hill kingdom of Gorkha would set out to expand its influence and control in the region. The reign of Privithi Narayan Shah, notable today as the founder of the modern Nepali state, oversaw the military expansion of Gorkha. By the end of Prithivi’s reign, in 1775 AD, Gorkha had assimilated states comprising most of the Himalayan hills and a small part of the Gangetic plains of Northern India into a unified territory. The capital was moved to a more fertile valley, about 200 kilometers east of Gorkha, colloquially called Nepal. The new state would adopt this name, and this region, now known as the Kathmandu valley, would become the center of political and administrative power. While attempts at further expansion were made by Prithivi Narayan Shah’s successors, the burgeoning state quickly face its limitations; it was surrounded by British India to the south, east and the west, while the Himalayas tended to be significant barriers for entry into Tibet. After a decisive defeat against the forces of the British East India Company in the Anglo-Nepal war of 1814 AD, the Shahs ceased all military expansions. The treaty of Sughauli, signed in 1816 AD formally established the borders between British India and Nepal, which largely remains the same until today. Pritihvi Narayan Shah often referred to the expanding Gorkha state as “a yam stuck between two boulders”, which would foreshadow the geopolitics of modern Nepal: a small, landlocked country, situated between and largely dependent on two of the biggest countries in the world.\n\nThe Shahs remained on the throne of Nepal from the late eighteenth century to 2006 AD, and consistently played a significant role in the social and cultural history of Nepal. However, their political influence waned with the emergence of the Ranas, an aristocratic family that ruled as hereditary Prime Minsters of Nepal from 1846 till 1951. During this period, the Ranas were kings in all but name, and the Shahs were relegated to ceremonial monarchs. Nepal, despite operating officially as an independent state, was a de-facto British protectorate, with the British Raj prioritizing a stable, subservient government in Nepal. The hundred years under Rana rule symbolized an era of authoritarianism, corruption and nepotism in the administration. In the backdrop of a rapidly industrializing global economy, the Ranas were content with entrenching the traditional economic and social structures. They were highly pessimistic of education for the common people and believed Nepal had neither the means, nor the necessity to industrialize. The Ranas were eventually overthrown by mass public protests in 1951, but their rule had left a legacy of oligarchy, discrimination and a culture of corruption that still hounds Nepali politics today.\nThe end of Rana rule led to short introduction of multi-party democracy. Nepal had its first elected Prime Minister and an elected legislative body. However, it also had a monarch who was deeply uncomfortable with his political presence. King Mahendra Bir Bikram Shah, the tenth monarch in the Shah dynasty, dismissed the government in 1960. Announcing himself as the supreme executive authority, Mahendra launched a pseudo-democratic form of government called the Panchayat system, which allowed elections but strictly on an individual basis; all ideological political parties were banned. Prioritizing the individual over the collective meant that elected representatives were typically rich, upper caste people, with direct or indirect ties to the king. The Panchayat would reinforce the societal structures enabled by the Ranas, while inevitably politicizing the bureaucracy. Climbing the bureaucratic ladder required favorable opinions from Panchayat appointed ministers. A culture of kiss-up-kick-down would pervade governmental offices and corporations, where any ideas different from those enforced by the those at the top of the bureaucracy, would be stifled and berated. This would also squash innovative ideas and new policies; traditional policies based on outdated economic models would become the norm.\nThe formation of Nepal Oil Corporation (NOC) in 1970 was one of the last institutional event of King Mahendra’s reign before his death in 1972. The NOC was established to establish a state monopoly on the import of oil, build the necessary infrastructure to stock and transport the oil, and set policies to regulate the downstream distribution of each petroleum product. The most prominent role of the NOC would be in setting the retail prices of oil with consideration for import fees, transportation costs and profit margins for retail distributors. The NOC was established as a state-owned corporation under the legislation Corporations Act of 1964, with the government of Nepal owning 99.4% of its shares, while other state-owned corporations, like Nepal Bank, Nepal Insurance Company and National Trading Limited, controlled a small minority of its stocks."
   },
   {
-    "objectID": "posts/mathdl/index.html#report",
-    "href": "posts/mathdl/index.html#report",
-    "title": "Notes on Generalization under infinite width regimes",
-    "section": "Report",
-    "text": "Report\nRead the full report (PDF)\nOriginally shared on Notion; migrated here on 16 December 2026."
-  },
-  {
-    "objectID": "posts/distillation/index.html",
-    "href": "posts/distillation/index.html",
-    "title": "Representational Geometry Aware Knowledge Distillation",
+    "objectID": "posts/reviewing-beans/index.html",
+    "href": "posts/reviewing-beans/index.html",
+    "title": "Reviewing beans",
     "section": "",
-    "text": "The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in Williams, et al.. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!"
+    "text": "The (incomplete) list of beans I consume and my thoughts on each. Started from ~2024"
   },
   {
-    "objectID": "posts/distillation/index.html#background",
-    "href": "posts/distillation/index.html#background",
-    "title": "Representational Geometry Aware Knowledge Distillation",
+    "objectID": "posts/reviewing-beans/index.html#preferences-grinding-brewing-recipe",
+    "href": "posts/reviewing-beans/index.html#preferences-grinding-brewing-recipe",
+    "title": "Reviewing beans",
+    "section": "Preferences, grinding & brewing recipe",
+    "text": "Preferences, grinding & brewing recipe\nI try to buy beans instead of grounds wherever I can. I used to have a Javapresse manual hand grinder, with a grind size of around 4-6 clicks. I have since (from Aug 2024) switched to a Kingrinder K6 and I grind mostly around 85 clicks.\nMy daily coffee driver is the Aeropress Go. For each bean, I experiment between the inverted method and the regular method, although I tend to prefer the inverted method largely these days. For the inverted method, I use about 130 ml of water with 15g ground coffee, while for the regular method, I use 15g of coffee with 220 ml of water. I add another 120-130ml of water after pressing on the inverted method; I don’t add water after brewing in the regular method. The water temperature is usually between 90–95 degrees (I adjust this frequently based on how much bitterness I want). I pour this water, stir for 10 seconds, then gently shake after 1:20 (put the paper filter and flip it the right way for the inverted method), and plunge for 30s at 2:00. I plunge all the way down (through the air noises). Finally, I usually do-not add sugar or milk, unless it is too bitter for me.\nI like my coffee with a bunch of bright, fruity and acidic tastes, although I can appreciate a nicely done dark roast once in a while. Like most of my other rankings in this site, the rankings are based purely on vibes and my tastes; I am not at all trying to be impartial and objective."
+  },
+  {
+    "objectID": "posts/reviewing-beans/index.html#section",
+    "href": "posts/reviewing-beans/index.html#section",
+    "title": "Reviewing beans",
+    "section": "2024",
+    "text": "2024\n\nNov 10\n3/10.  Hate to hate on one of the most popular Nepali coffee here but this batch of Belizi did not do it for me. Got this in late July (the bag tells me it was roasted in May) and it absolutely sucked. So much so that this was my backup bean, the one I have when I just need the caffeine hit and don’t care about the taste. It had no flavor and I could not get it to not be bitter at all. It’s kinda weird because I’ve made good cups of Belizi before. Maybe I just got a bad bag?\n\n\nNov 2\n\n\n\nRegalia Cecilio Aguilar. Bought from Black Fox in NYC\n\n\n8.5/10 Loved this one, not as fruity as the beans I usually love but there was a ton of variety in the cup, which made the drinking experience a lot more enjoyable. The date notes were totally new to me and kinda amazing, especially towards the ends of a cup. Totally recommend!\n\n\nSept 16\n\n\n\nNuwa Coffe Light Roast\n\n\n7/10. Finally got done with a 1kg of light roasts from Nuwa that I got when I was back home in the summer. They’re one of the best roasters based in the Kathmandu valley in my experience, although they can be a bit inconsistent. I got a big batch this time and used it over a course of ~1.5 months. There’s something different about Nepali light roasts that I feel is very interesting. There’s a tinge of fruity flavor, but not as sharp as some of the other ones. Still smells pretty good though!\n\n\nAug 20\n\n5/10 This was roasted slightly darker than my usual taste. I feel like this would have connected with me better if I was better at brewing dark roasts. Had a unique aftertaste that I think grew on me over time. Good beans if you ever feel an itch for some darker roasts.\n\n\nAug 6/ July 14/ June 17\n\n\n\nBlacksmith Indoensian Anaerobic\n\n\n8.5/10. My standout fave from Blacksmith this summer. Felt fresh, flavorful and weirdly unique (in a good way). The smells were amazing very morning, to the extent that my dad (who is an instant-coffee head through and through), was compelled to give it a try. This was the first anaerobic processed beans I’ve had, and I’m not sure how much this added to the feeling of uniqueness.\n\n\nJuly 2\n\n\n\nBlacksmith Ethiopian\n\n\n7/10. Classic Ethiopian with all the classic tastes. Feels good to go back to the classics once in a while.\n\n\nJune 2\n\n\n\nBlacksmith Burundi\n\n\n4/10. Did not vibe with it as much I as thought I would. Felt kinda underextracted even when steeping times were in the 2:30s. The flavor notes being too many things should’ve been an indicator.\n\n\nApril 7\nKenyan Gesha from Black Fox. Forgot to take a picture :(\n9/10. Amazing floral taste, had some sweetness and the texture was rich and full bodied. Took me a while to make it work on the aero press (had to let it steep until 2:30). It was my first Geisha; I get the hype now\n\n\nFeb 12/ March 17/ April 29\n\n\n\nTarget Ethiopian Light Roast\n\n\n4/10. Sometimes you get lazy and just want to get something cheap that gets the job done. For a mass market pre-ground coffee, this is surprisingly good. The cups were somewhat unpredictable, but once in a while I was pleasantly surprised by the taste."
+  },
+  {
+    "objectID": "posts/pca-sports/index.html",
+    "href": "posts/pca-sports/index.html",
+    "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
     "section": "",
-    "text": "The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in Williams, et al.. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!"
+    "text": "Outliers in sports, whether spectacular or disastrous, are always fascinating. There’s always a great story, whether it’s the glamor of 2011 Aaron Rodgers or the disappointment of 2017 Carmelo Anthony. So, in this post, I’ll be briefly summarizing a relatively easy technique to weed out the outliers and measure player performance in soccer and football."
   },
   {
-    "objectID": "posts/distillation/index.html#report",
-    "href": "posts/distillation/index.html#report",
-    "title": "Representational Geometry Aware Knowledge Distillation",
-    "section": "Report",
-    "text": "Report\nRead the full report (PDF)\nOriginally shared on Notion; migrated here on 16 December 2026."
+    "objectID": "posts/pca-sports/index.html#previous-works",
+    "href": "posts/pca-sports/index.html#previous-works",
+    "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
+    "section": "Previous works",
+    "text": "Previous works\nA lot of work has been done in the analytics community with categorizing players with unsupervised learning, most of which use K-means as the clustering algorithm and leverage Principal Component Analysis to reduce dimensions and prevent the curse of dimensionality. Examples can be seen for football here,here and here. Similarly, examples for soccer can be seen here and here (This one uses ratings from EA’s FIFA video game series, which is far from the most comprehensive method to understand player performance, but the write-up is pretty good, so I had to include it). Most of the current work, the above ones included, take a bunch of stats, reduce dimensions using PCA, and do one or either of the following two things:\n\nGroup players based on their playing style. In football, it might be something like separating the athletic dual-threat quarterbacks like Lamar Jackson and Deshaun Watson from slower and pure passer types like Drew Brees and Tom Brady. These analyses mostly use descriptive stats (stats that do not strictly measure player performance but mostly describe the style of the player, such as age, weight, percentage of passes that are long, average shot distance)\nGroup players based on performance. Who was the best player based on a list of concrete performative stats (stats that strictly measure performance, examples like EPA/dropback, CPOE in football, non-penalty xG, xA, passing accuracy in soccer)\n\nI’m going to group players solely based on their performance. So, I will only be using performative stats. No descriptive stats since they would just add noise to the data. I’m trying to figure out players on the edge, ideally, I would like to find a few clusters with only a few entries and one big sprawling cluster. Using k-means for this is not a great idea. k-means tends to produce compact clusters and without extreme outliers, no cluster will have only one or two points. With k-means there’s also the problem of having to specify the number of clusters before the algorithm finds the clusters, which is not ideal. Instead, we’re going to use hierarchical clustering with single linkage."
+  },
+  {
+    "objectID": "posts/pca-sports/index.html#a-brief-introduction-to-hierarchical-clustering-and-single-linkage",
+    "href": "posts/pca-sports/index.html#a-brief-introduction-to-hierarchical-clustering-and-single-linkage",
+    "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
+    "section": "A brief introduction to Hierarchical Clustering and single linkage",
+    "text": "A brief introduction to Hierarchical Clustering and single linkage\nFor people unfamiliar with hierarchical clustering, I want to give a gentle and brief introduction in this section. This site has a more comprehensive guide to hierarchical clustering for those interested.\nHierarchical clustering, as its name suggests, forms a hierarchy of objects, with clustering being done in accordance with this hierarchy. Let’s say you have n points. It starts off with placing each point as its own node at the bottom of a tree. It takes the two closest points and links them in a way similar to building a tree. The combination of these two points essentially form a point, and the process repeats now with n-1 points. This process occurs recursively until there is just one point, in which point the tree has been built. This tree, which is called a dendrogram looks something like the picture below:\n\nNow, clusters can be separated by simply cutting the tree at a particular height. For instance, in the above dendrogram, if we require five clusters, we can cut the tree to form these five clusters: (2,10) (5,8,9) (1,4) (3) (6,7). The best advantage of hierarchical clustering over k-means is that we can figure out the relationship of a point with the other points in the data without having to pre-determine the number of clusters.\nNow, the notion of “closeness” between the point has to be based on some mathematical property. In most cases, it’s simply the Euclidean distance between the two points. When points are joined in a cluster, the closeness of the cluster has to extend the Euclidean distance has to be extended. How do we define the distance between the clusters? Is it the closest distance? Farthest? This is where single linkage comes into play. Single linkage defines the distance between clusters as the shortest distance between two points in a cluster. Single linkage forms one really big cluster in the data, since even a point with a significant distance can easily join the big cluster. The points that do not have unusually high or low values. These are the outliers we are looking for.\nNow that the introductions are done, let’s get started!!"
+  },
+  {
+    "objectID": "posts/pca-sports/index.html#clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues",
+    "href": "posts/pca-sports/index.html#clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues",
+    "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
+    "section": "Clustering forwards from the 18-19 season across the top 5 European soccer leagues",
+    "text": "Clustering forwards from the 18-19 season across the top 5 European soccer leagues\nThe data was retrieved from FbRef, using their export to CSV option. In particular, FbRef has a section for the stats of all the players in the Big 5 European Leagues (La Liga, Premier League, Bundesliga, Ligue 1 and Serie A). Various types of stats like passing, shooting, and shot creation are available.\nThe first step is to filter your dataset and determine which stats to use as features for clustering. I decided to filter the dataset and only include the forwards so that the stats would be more comparable. As mentioned above, I’ve only decided to include performative stats, aka, stats that strictly measure performance. After looking into the available stats, I decided to use the following 16 stats.(Please note that I did not perform any objective feature selection. These features were selected by me, subjectively, as what I considered as performative stats. Feel free to let me know if you disagree or have any suggestions about adding other features)\n\nPassing: Short Pass Attempts, Short Pass Completion %, Medium pass Attempts, Medium Pass Competition %, Long Pass Attempts, Long pass Competition%, xA, Progressive Passes- Includes passing performance in short, medium and long passes. xA is to quantify how effective their passes are in producing a good shot. Progressive pass is an indicator of how much they move the ball upfield relative to the other players in the team.\nShooting: xG, G-xG: xG is an indicator measuring how many chances they get. G-xG measures the efficiency of a player’s shooting capabilities.\nShot Creation: SCA, GCA - Shot Creating Actions and Goal Creating Actions, pretty self-explanatory\nPossession: Dribble Attempts, Dribble Success %, Dispossessions, Progressive Distance - Dribbling performance. Dispossessions indicate how often they lose the ball. Progressive distance is an indicator of how much the player moved the ball forward by dribbles or carries\n\n\nPrincipal Component Analysis\nFor those unfamiliar with PCA, I would recommend checking this out. I will not be going into detail about PCA here. Simply, all we’re doing with PCA is taking our data which is in 16 dimensions and reducing it to lower dimensions, while also retaining the variance in the original data. Why do we do this? Because clustering algorithms do not work well in higher dimensions. This is a common problem of working in high dimensions,the curse of dimensionality.\nI used R’s prcomp() function to scale the data and perform PCA. After that I used plotted the rotation vectors in the plane of the first two principal components, which is given below\n\n\n\nRotation vectors for the sixteen features. Provides some insight and interpretation on where data points are placed in the PC1/PC2 plane, however, it is hard to isolate the effect of one particular feature\n\n\nNow, we have to select a subset of the 16 dimensional PCA vectors to perform the actual clustering. Since we are looking to retain as much variance as possible, we can see how much variance is explained by adding each component\n\nAs you can see from the above figure, taking the first 7 components explains more than 80% of the variation while reducing the number of dimensions by almost half! So, we will be selecting these components and performing the hierarchical clustering on them.\n\n\nClustering\nUsing the hclust() method and cutree() to cut the dendrogram into two clusters, we get the following graph.\n(Note that these graphs have high resolutions and are automatically resized for this post. To see the picture more clearly, click on the image and zoom in)\n\n\n\nHcluster with k=2. Messi is the only outlier\n\n\nAs a Barcelona and Messi fan, few things please me as much as this picture. Another collection for r/TopRightMessi (great sub btw).\nMessi supremacy aside, it’s also interesting to note the other visual outliers. Neymar and Mbappe are obvious outliers, with Neymar closer to Messi, which intuitively makes sense. Messi and Neymar sometimes play deep, are excellent dribbles, and are great at creating shots and assists. Mbappe meanwhile is a clinical finisher and a dribbler. Leveraging the interpretability of the rotation vector, their positions in the graphs somewhat make sense. Mbappe has the highest npXG and has the fourth-highest G-xG. Indeed, if we increase the number of clusters to 4, we have Messi, Neymar and Mbappe each in their own cluster and the rest are in one big cluster\n\n\n\nHcluster with k=4. Outliers include Messi, Neymar and Mbappe\n\n\nIt’s important to note that it’s tricky to isolate the effect of one or even a few variables on where a point is placed in the PC1/PC2 plane, and since the PC1/PC2 plane does not accurately represent the actual distribution of the data we are clustering with, the visual method of separating the clusters can be a bit misleading. For instance, with k=5, we could expect one of the points on the right edge like Eden Hazard, Papu Gomez, Josip Iličić, or Jadon Sancho to be the next singleton cluster.\n\n\n\nHcluster with k=5, Joaquin Correa is the surprisingly the next outlier\n\n\nHowever, it’s actually Joaquin Correa, who’s at the upper right of the big cluster, colored in red. Why? I’m not exactly sure, but Correa does have significantly above average stats. He’s 6th in Long pass %, 10th in Short pass %, 11th in SCA, 14th in GCA, 24th in Progressive Distance. In fact, he’s consistently over the mean in 12 of the 16 features. (Messi and Neymar, for comparison, are above average on an astounding fifteen stats; Mbappe is above average on twelve stats) These disparities above the mean probably add up over the PCA dimensions. This case could be a classic case of more variance being hidden in the other 5 PCA components besides PCA1 and PCA2."
+  },
+  {
+    "objectID": "posts/pca-sports/index.html#quarterbacks-in-the-nfl-from-2010-2019",
+    "href": "posts/pca-sports/index.html#quarterbacks-in-the-nfl-from-2010-2019",
+    "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
+    "section": "Quarterbacks in the NFL from 2010-2019",
+    "text": "Quarterbacks in the NFL from 2010-2019\nI thought it would be interesting to replicate this analysis for the NFL, where advanced statistics are a bit more common. NFL is also an interesting case because the disparity in talent a performance amongst the quarterbacks is not much; if you’re bad you’re not getting significant playing times at all. So, an outlier would be harder to find than compared to soccer.\nUsing nflfastr, I scraped the play by play data from 2010 to 2019, and perform the same analysis on quarterbacks. I filtered the dataset to only included quarterbacks that had at least 200 dropbacks in the season. A dropback is simply when a quarterback drops back to pass (Rushing plays by a Running Back not included). The statistics I’ve included are:\n\nEPA/dropback, EPA success rate: Based on the expected points models of nflfastr, this is an indicator of how much points a quarterback generates each time they drop back. EPA success rate measures how often they contribute positively to the team\nCompletion Rate: Passes completed/ Total Passes. Measures efficiency.\nFumble Rate, Sack Rate, Interception Rate: Self-explanatory. The lower the better\nTouchdown Rate: Touchdown Passes/ Total Passes. A rough measure of how many passes are needed for a touchdown\nAir EPA/ Yards After Catch (YAC) EPA: Air EPA is a measure of how much Expected Points the QB added just due to this pass. YAC EPA is the EPA after the receiver catches the ball and runs. Both of these are normalized per completion.\nAir Yards Per Completion: Average pass length.\nCarries Per Game: For QB rushes, self-explanatory\nYards Per Carry, Rushing EPA Per Carry: How beneficial a rush is for the team, both in raw yardage and the EPA\n\n\nPrincipal Component Analysis\nUsing prcomp(), PCA on the 13 features results in the following rotation vector in the PC1/PC2 plane are given below:\n\n\n\nRotation vectors for the 13 features on the PC1/PC2 plane\n\n\nFrom the variance plot, we can see that taking the first six features retains about 85% of the variance. So, we will be using the first six components for clustering\n\n\nClustering\nWith hclust() and k=2, we get the following graph\n\n\n\nk=2, with Tim Tebow as the outlier\n\n\nAnd….it’s Tim Tebow. Of course, any talk of outliers amongst NFL quarterbacks would be incomplete without Tim Tebow’s short-lived but infamous NFL career. The eye test would approve Tebow’s 2011 season as an outlier as well. There’s Tim, right on the bottom left, miles away from the central cluster. Why is he there, with no one remotely close? Primarily because of air yards. Tebow’s 28 yards per completion leads the way amongst all the quarterbacks in the decade, the guy behind him is Josh Allen in 2018 with 20 yards per completion. Of course, Tebow also ranks dead last in completion rate and has the highest air EPA/completion which sets him apart from Allen. Surprisingly, Tebow was average in almost other stats, his outlier status overwhelmingly depends upon the way he threw (and occasionally completed) long passes.\n\n\n\nk=3. 2016 Goff and 2011 Tebow are the outliers\n\n\nNow, withk=3, the next outlier is Jared Goff in 2016. Goff’s rookie season was terrible, being described as “technically the worst quarterback in the last 15 years”. This is clear from his stats. Goff has the worst EPA/dropback, success rate, and second-worst rushing EPA/carry. Goff is below average in all but two stats. The ones he’s above average? YAC EPA and Interception rate. Not a good start to his career. Luckily, Goff turned out ok I guess; while he isn’t dazzling breaking records, he did get to the Superbowl and has been selected to multiple Pro- Bowls.\n\n\n\nk=5. 2015 Peyton Manning and 2017 Brian Hoyer are the new additions\n\n\nNow, the next group of outliers is a little bit unexpected. From the eye test of the PC1/PC2 plane, I was expecting a positive outlier, maybe a 2013 Peyton Manning or 2019 Drew Brees. We got Manning alright, but surprisingly it was 2015 Peyton Manning. With k=5, Peyton’s 2015 and Brian Hoyer’s 2017 come out as the outliers. While both Hoyer and Peyton don’t have great EPA/dropback, success rate or completion percentage, they do exceptionally well as rushing EPA/carry, especially as quarterbacks that are traditionally not considered good runners. Of course, they didn’t do it much, but when they did, it was lethal. Peyton was averaging one carry per game with an EPA per carry of 2.23 while Hoyer was slightly ahead of him at 2.68. They did not have exceptional seasons in the traditional sense, but poor passing performance and effective rushing performance is probably why they are here.\nYou may have noticed one thing that’s different between soccer and NFL. Most of the soccer outliers were positive outliers, however, it seems to be the opposite in the NFL. Is this because it’s harder to be a positive outlier in the NFL than in soccer? Soccer stats are also more individualized and less dependent upon the team around the player; a soccer player’s stats do not get penalized if the team around him is not great in comparison to an NFL quarterback. For instance, take soccer stats like dribbling success, progressive distance, or passing percentage. Sure, having good players around you always helps, but Messi would be great at those stats whether he plays for Barcelona or Norwich City. He might not get as many goals or assists as he does in Barcelona, but I think his xG, xA, SCA at the least would still be great. The stats in the NFL, however, are more dependent on the team around a quarterback. A QB cannot register a positive EPA without another of his teammate making a play. Add to this the role of the offensive line and the playmaking style of the offensive coordinator, and we can see how having an exceptionally high EPA is not always under the QB’s control.\nIn fact, fork=10, you get the season that most people would consider a positively exceptional season, Drew Brees in 2018. Before that you get Hoyer again in 2016 (k=6), Teddy Bridgewater in 2019 (k=7, Very high YAC/completion, possibly due to Michael Thomas’ exceptional season), John Skelton in 2012(k=8,I have no idea who this guy is…seems like he was terrible though) and Josh Allen in 2018 (k=8, high Air EPA, air yards per completion, basically a more stable version of Tebow). The graphs for each of these is included in the Github Repo.\nI think one of the coolest thing about this method is that you get players that you wouldn’t necessarily associate as being an outlier just from watching them play. Of course, the relative lack of interpretability means that this would probably not be the best method for transfer or trade decisions, but, as a fan, it’s a great way to interact with sports data and explore the lesser-known, yet fascinating season and careers in sports.\n\nThe dataset, code and additional graphs used in making this blog post can be found in the Github Repo."
+  },
+  {
+    "objectID": "posts/best-music-2022/index.html",
+    "href": "posts/best-music-2022/index.html",
+    "title": "Best music of 2022",
+    "section": "",
+    "text": "Some Nepali releases I really enjoyed this year are: Space - Kapaas, Rachana Dahal - Bhumari, and Ulto Pulto - Kata Harauchau.\n\n10. Ethel Cain - Preacher’s Daughter\nCouldn’t really connect with the last half of the album as much, but American Teenager is probs my favorite song of the year.\n\n\n\n9. Sudan Archives - Natural Brown Prom Queen\nIt’s hard to pinpoint what’s great about this album, the vibes are immaculate all round. Great production and range in the songs, you gotta appreciate how elegantly Sudan switches from rap to rnb to pop.\n\n\n\n8. JID - The Forever Story\nI didn’t listen to a lot of hip hop this year, but JID is never not in the rotation. Great features, the best Mos Def verse I’ve heard for a loong time.\n\n\n\n7. Jockstrap - I Love You Jennifer B\nGot me doubting my prejudices against electronic music.\n\n\n\n6. Hatchie - Giving The World Away\nInsane how little I’ve heard about Hatchie in traditional music publications. That shoegaze+pop combination is hot as hell.\n\n\n\n5. Luceria Dalt - ¡Ay!\nPitchfork is pretty meh most of the time, but once a year they BNM a relatively obscure artist whose work connects with me so much that I can’t help but care about their rankings. This album feels hyptonic, the jazzy undertones with Dalt’s soft and intimate singing voice feels so cerebral and otherworldly. It’s like that meme when your soul leaves your body.\n\n\n\n4. Black Midi - Hellfire\nCool new addition to the Black Midi cinematic universe. This one features stories of a homicidal boxing fan, debates over chilies and cheese and a tale on the dangers of gambling. Between all this chaos, the track Still is unironically, one of the most sincere and heartfelt break up song.\n\n\n\n3. Nilüfer Yanya - PAINLESS\nI am in love with the production on this album. It’s colorful, insanely catchy and fun in a way that a few albums are. Haven’t stopped listening to this throughout the year, and I think some of these songs will be in the rotation for a while.\n\n\n\n2 . Alvvays - Blue Rev\nI thought this album was kinda meh on the first listen, but it has really grown on me. Really really love how some of the songs feel shoegazy, while having that classic alvvays dreampop charm. Amazing mellow nostagic vibes.\n\n\n\n1. Black Country New Road - Ants From Up There\nI’m not usually super emotionally invested in music, but the lyricism on this album resonated with me in such a way that I am sure it will remain one of my favorite albums of all time."
+  },
+  {
+    "objectID": "posts/augustus-prima-porta/index.html",
+    "href": "posts/augustus-prima-porta/index.html",
+    "title": "The politics of late stage republican Rome in the Augustus of Prima Porta",
+    "section": "",
+    "text": "This is an essay describing the politics represented in the famous portrait statue of Augustus, the first Roman Emperor. This is the longer draft of my final research paper for an Art History class I was taking to fulfill my core requirements. I take a deep dive into Roman Republican political history, and present the Prima Porta statue as an example of the contradictory social and political values needed to transform the unstable late Roman Republic into a strong, centralized empire.\nThis is probably the best writing I’ve done for a class in undergrad, and is definitely the deepest I’ve dived into a non STEM topic. Gotta love statues and ancient politics. 😊\n\n\n\nAugustus of Prima Porta\n\n\nThe statue of Augustus from Prima Porta is a well known statute of Augustus Caesar, the first Roman emperor, and the founder of the Roman Empire. The statue is dated to around the time of Augustus’ death in 14 AD and was excavated from the villa of his wife Livia located in Prima Porta, a northern suburb of Rome. Standing greater than life-size at over 2 meters in height, the statue navigates through various aspects of Augustan identities as an imperator (commander), the princep (the first person) as well as his unique role in Roman society as the primus inter pares (first amongst equals). Transforming a proudly republican Roman society, skeptical of tyrannical authority and plagued by internal strife, into a stable empire with supreme power vested in Augustus required a calculated cultural revision, one which needed to strike the balance between traditionalism and revolutionism. The design and influences behind the Prima Porta statue reflects this balance. The Prima Porta statue takes the Roman traditions associated with representation, and adds a distinctly Hellenistic element to it, leading to an amalgamation that it is riddled with contradictions and ambiguities, which reflects the ambiguous and contradictory politics necessary for the cultural transformation of the Augustan age.\n\n\n\nDoryphoros of Polyklietos, the Hellenistic inspiration for the statue\n\n\nThe largest Hellenistic inspiration in the statue likely comes from the Doryphoros of Polyklietos. While there is no direct evidence of the original Doryphoros, there is sufficient evidence to indicate that Polyklietic sculptures, and the Doryphoros in particular, were discussed, copied and replicated in Roman society. The largest similarity in Doryphoros and the statue of Augustus comes from the stance and posture; Augustus is portrayed standing in a counterbalanced contrapposto pose, with the bulk of his weight on the right leg, in a stance that parallels the Doryphoros. Both the Doryphoros and the Prima Porta statue are of similar size and proportions. Standing around 2 meters tall, the larger than life height results in their classification as being of a “heroic size”. The Polykleitic proportion of the ratio between head and body of 1:7 is very close to the 1:7.5 ratio in the statue from Prima Porta. Although there have been scholarly debates about the extent to which the Prima Porta statue quotes from the Polykleitic model, the extant similarities in size and stature as well as the documented awareness of Doryphoros in Roman society leads to the conclusion that Augustus was stylistically drawing from the canon of Polykleitos and deliberating associating himself with the values that were represented by the model of Doryphoros. Quintilian associated the Doryphoros-type classical sculptures with the ideals of gravitas (dignity) and sanctitas (moral integrity), ideals that would not only benefit Augustus in his role as the princep but also reinforce his claims to be primus inter pares. Pollini summarizes the Roman values of a Doryphoric-type sculpture as “a metaphor of masculine beauty, moral purity and strength.” The idealistic beauty and strength in a Doryphoric statue of Augustus reflects the unity and order, core tenets of the newly formed empire.\nThese ideals of masculinity ideal beauty and purity were often associated with the ideal youth. Youthfulness and the ideals associated with it were integral to Augustan politics. As someone who was thrust into Roman politics as a teenager and had to struggle against the more experienced Marc Antony to wrestle power, projecting his youthfulness into a political advantage was paramount in his success. As Octavian, he made a deliberate effort to evoke comparison with Alexander the Great, and parlay the specific coincidences in their lives to his advantage. Alexander, like Augustus, was thrust into power in his early twenties as a result of the untimely death of his father. The busts of Augustus during the war with Antony reflect a striking similarity to the youthful portraits of Alexander. Eschewing the traditional veristic style of portraiture that places an emphasis on idealizing old age and its association with wisdom, Augustus portrays himself with classical features and tousled hair locks. The resemblance between Alexander and Augustus can be seen in the dramatically turned and tilted head as well as the shape of the face, lips, chins and cheekbones. The military might of Alexander, as well a cult of divinity surrounding him, were ideals that would be important for Augustus to project in order to curry favor with both the Roman people and aristocracy. Augustus’ face in the Prima Porta statue, with its classical features, still projects the youthful vigor associated with Alexander. However, unlike the previous busts, the face in the Prima Porta statue is only slightly turned with neatly arranged hair and distinctly Augustan features. In alluding to Alexander, while distinctly portraying Alexander, Pollini considers the Prima Porta statue to be both retrospective and prospective : “retrospective in that it invites comparisons with the Classical Greek past” and “prospective in that it reflects the optimism of the Augustan Principate and visually signalled that Augustus himself–not Alexander– was to be the model for future Roman leaders.” The intricate integration of Alexandrian imagery, projects confidence and optimism for a new Roman Empire, with allusions to the empire of Alexander, while retaining a distinctly Roman character."
+  },
+  {
+    "objectID": "posts/nba-visualization/index.html",
+    "href": "posts/nba-visualization/index.html",
+    "title": "A guide to NBA visualization using Python and NBAgrapher",
+    "section": "",
+    "text": "Let’s start with the simplest kinds of visualizations, scatter plots. Let’s create a basic plot that compares the careers of Allen Iverson and Kobe Bryant, using plot_player_season, a function that uses sportsreference to get the data.\nnbagrapher.plot_player_season(players=['iversal01','bryanko01'], stat=\"points\")\n\n\n\n2004 was rough for both Kobe or AI; that dip is quite notable\n\n\n\n\n\nplayers: a list of the basketball-reference id of Kobe and Iverson. It’s pretty easy to figure out a player’s basketball-reference id from their URL. For instance, for Lebron James, its “jamesle01”. You can include more than two players in the list, or alternatively you can also include just one player.\nstat: tells the graph what stat to plot. In this case, it’s points. For a full list of valid stats, you could have been chosen, see here\n\nThat’s it! A quick, easy script that does the job. Now, what if we want the same thing, but per 100 possessions and only in the playoffs. For that, we use plot_player, which uses basketball_reference_scraper.\nnbagrapher.player_season(players=['iversal01','bryanko01'],stat=\"PTS\",stat_type=\"PER_POSS\",players_label=[\"Allen Iverson\",\"Kobe Bryant\"])\n\n\n\nCrazy how Kobe didn’t win MVP in 2006 despite averaging 45 pts/100 possession\n\n\n\n\n\n\nplayers: same parameter as above\nstat_type: what kind of stat are we using. We are using per possession data, so the stat_type will be “PER_POSS”\nstat: tells the graph what to plot. Note that since this is a basketball_reference_scraper function, the stats that are valid in this case is different from the one above. The available stats depend upon your value of stat_type. See here\nplayers_label: The names to include in the plot legend. If not included, it would have used the basketball-reference id instead\n\nNow, until this point, we’ve only plotted graphs for players. Let’s do it for teams. Let’s see how the team I support, the Philadelphia 76ers, compared to the Golden State Warriors between 2013 and 2016 in terms of points. The “process era” Sixers against the best team in NBA history.\nnbagrapher.plot_team_season(teams=[\"PHI\",\"GSW\"],stat=\"points\",start_season=2013,end_season=2017)\n\n\n\nThis doesn’t look as bad for the Sixers as I had anticipated. They’re almost neck to neck in 2014\n\n\nThe arguments are mostly self-explanatory. An important thing to note is that the parameter end_season=2017 represents the 2016-17 season. This is true in all the functions of NBAGrapher.\nAdditional scatter charts include player and team-based plots on a game to game basis, check the documentation for more details!"
+  },
+  {
+    "objectID": "posts/nba-visualization/index.html#scatter-plots",
+    "href": "posts/nba-visualization/index.html#scatter-plots",
+    "title": "A guide to NBA visualization using Python and NBAgrapher",
+    "section": "",
+    "text": "Let’s start with the simplest kinds of visualizations, scatter plots. Let’s create a basic plot that compares the careers of Allen Iverson and Kobe Bryant, using plot_player_season, a function that uses sportsreference to get the data.\nnbagrapher.plot_player_season(players=['iversal01','bryanko01'], stat=\"points\")\n\n\n\n2004 was rough for both Kobe or AI; that dip is quite notable\n\n\n\n\n\nplayers: a list of the basketball-reference id of Kobe and Iverson. It’s pretty easy to figure out a player’s basketball-reference id from their URL. For instance, for Lebron James, its “jamesle01”. You can include more than two players in the list, or alternatively you can also include just one player.\nstat: tells the graph what stat to plot. In this case, it’s points. For a full list of valid stats, you could have been chosen, see here\n\nThat’s it! A quick, easy script that does the job. Now, what if we want the same thing, but per 100 possessions and only in the playoffs. For that, we use plot_player, which uses basketball_reference_scraper.\nnbagrapher.player_season(players=['iversal01','bryanko01'],stat=\"PTS\",stat_type=\"PER_POSS\",players_label=[\"Allen Iverson\",\"Kobe Bryant\"])\n\n\n\nCrazy how Kobe didn’t win MVP in 2006 despite averaging 45 pts/100 possession\n\n\n\n\n\n\nplayers: same parameter as above\nstat_type: what kind of stat are we using. We are using per possession data, so the stat_type will be “PER_POSS”\nstat: tells the graph what to plot. Note that since this is a basketball_reference_scraper function, the stats that are valid in this case is different from the one above. The available stats depend upon your value of stat_type. See here\nplayers_label: The names to include in the plot legend. If not included, it would have used the basketball-reference id instead\n\nNow, until this point, we’ve only plotted graphs for players. Let’s do it for teams. Let’s see how the team I support, the Philadelphia 76ers, compared to the Golden State Warriors between 2013 and 2016 in terms of points. The “process era” Sixers against the best team in NBA history.\nnbagrapher.plot_team_season(teams=[\"PHI\",\"GSW\"],stat=\"points\",start_season=2013,end_season=2017)\n\n\n\nThis doesn’t look as bad for the Sixers as I had anticipated. They’re almost neck to neck in 2014\n\n\nThe arguments are mostly self-explanatory. An important thing to note is that the parameter end_season=2017 represents the 2016-17 season. This is true in all the functions of NBAGrapher.\nAdditional scatter charts include player and team-based plots on a game to game basis, check the documentation for more details!"
+  },
+  {
+    "objectID": "posts/nba-visualization/index.html#shot-charts",
+    "href": "posts/nba-visualization/index.html#shot-charts",
+    "title": "A guide to NBA visualization using Python and NBAgrapher",
+    "section": "Shot Charts",
+    "text": "Shot Charts\nShot charts are a great form of visualization, specific to basketball, that show where a player shoots from on the floor and how successful they are at shooting. NBAGrapher supports two forms of shot charts.\nThe first one is called a scatter chart, where each shot is represented as a dot. A made shot is colored in green and a missed shot is red. The following code plots the shot chart"
+  },
+  {
+    "objectID": "posts/favorite-albums-2023/index.html",
+    "href": "posts/favorite-albums-2023/index.html",
+    "title": "Favorite albums of 2023",
+    "section": "",
+    "text": "With the start of my grad program this August, I have had less time to dig deep into the lore of the albums I like. So, this year’s list will be less informative than my already uninformative lists. I’ve also been less online (thankfully), so this might be my most original list to date. Yayy!!\nThe code I wrote for scarping my top played songs broke (RIP), and I would rather do something more fun than dig through Lastfm’s broken API. But can’t skimp out on the only yearly tradition I have going! Instead, here’s my Spotify wrapped and lastfm yearly report. I leave any inferences on the differences between them as an exercise to the reader.(tldr; Spotify doesn’t count December streams and generally sucks for analytics. Don’t trust your wrapped, folks!)\n\n\nBefore moving into the list proper, I implore anyone who hasn’t heard of them to go listen to Gauley Bhai’s Joro album. It’s from 2019, but this past year, it has become one of my favorite albums. The album is like if Jhalak Man Gandarbha, Mdou Moctar and Black midi collabed on an album. Insanely fun while retaining a distinctly Nepali character. Amazing record, amazing band, can’t wait for what they have coming next.\nAnyway, honorable mentions to Paramore - This is Why, Black Country, New Road - Live At Bush Hall, Indigo De Souza - All of This Will End and Slowdive - everything is alive.\n\n10. Jeff Rosenstock - HELLMODE\nClassic Jeff; bangers after bangers after bangers. I saw him live this year and my man has energy dripping throughout a 2hr set. Gotta respect that.\n\n\n\n9. Wednesday - Rat Saw Good\nNot sure where I saw this, but this album is best described as shoegaze+country. I love the writing & stories in some of the songs (Quarry and Formula One are heartbreaking).\n\n\n\n8. Joanna Sternberg - I’ve Got Me\nLove the comps to Joanna Newsom.\n\n\n\n7. Sufjan Stevens - Javelin\nI don’t think this is a sad album, (not in the same way as Carrie & Lowell for eg), but I think the context surrounding the album makes it so much more tragic. It has the same intricacies, experimentation and beautiful songwriting that is characteristic of Sufjan. Can’t say this has been on rotation for too much, but you gotta appreicate the artistry.\n\n\n\n6. Caroline Polachek - Desire, I Want to Turn Into You\nI will concede that this album has a few duds but the highs make up for it. Pretty in Possible and Bunny are absolute bangers. Great voice, great synths, love Caroline!\n\n\n\n5. Mad Honey - Satellite Aphrodite\nGod bless r/indieheads’s new release threads. Satellite Aphrodite is a combination of dreamy, shoegazy sounds that make you feel things. Kamakura is an excellent song. Super underrated band!!\n\n\n\n4. Wild Nothing - Hold\nI’m a sucker for a good synth pop album. This is a great combo of nice poppy synth tunes with some great dreamy ones. I loved the Hatchie feat and The Bodybuilder is a great track!\n\n\n\n3. Geese - 3D Country\nWeird and experimental in all the ways that I love. I love the vocals, love the esoteric genre combinations. It’s groovy, chaotic and goofy.\n\n\n\n2. Hotline TNT - Cartwheel\nGreat shoegaze! Nothing else to say.\n\n\n\n1 Lemon Twigs - Everything Harmony\nI love the Beach Boys! I love good, catchy harmonies that also make me want to cry. This album has all of that. I love the Beach Boys!"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research, etc.",
+    "section": "",
+    "text": "Publications and preprints. See also Google Scholar.\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2612.10211\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Tuka Alhanai. IJCNLP–AACL 2026 · Short Papers\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nHao Zheng, Hu Wang, Tiantian Zheng, Prajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2605.31115\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Mohammad Amjad, Dmytro Zhylko, Tuka Alhanai. arXiv preprint arXiv:2509.25253\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Mohammed Ghassemi, Tuka Alhanai. JCDL 2022\n\n\n\n\n\n\n2022\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html#papers",
+    "href": "research.html#papers",
+    "title": "Research, etc.",
+    "section": "",
+    "text": "Publications and preprints. See also Google Scholar.\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2612.10211\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Tuka Alhanai. IJCNLP–AACL 2026 · Short Papers\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nHao Zheng, Hu Wang, Tiantian Zheng, Prajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2605.31115\n\n\n\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Mohammad Amjad, Dmytro Zhylko, Tuka Alhanai. arXiv preprint arXiv:2509.25253\n\n\n\n\n\n\n2025\n\n\n\n\n\n\n\n\n\nPrajjwal Bhattarai, Mohammed Ghassemi, Tuka Alhanai. JCDL 2022\n\n\n\n\n\n\n2022\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html#reports-miscellaneous-projects",
+    "href": "research.html#reports-miscellaneous-projects",
+    "title": "Research, etc.",
+    "section": "Reports & miscellaneous projects",
+    "text": "Reports & miscellaneous projects\nClass projects, reports, and other research notes.\n\n\n\n\n\nClassifying EEG using shape measures\n\n\n\nExploring representational measures for classifying EEG signals.\n\n\n\n\n\n\n\n\n\n\nHow good is LEACE for fairness\n\n\n\nBenchmarking concept erasure for intersectional bias in language model embeddings.\n\n\n\n\n\n\n\n\n\n\nNotes on Generalization under infinite width regimes\n\n\n\nGeneralization bounds, neural tangent kernels, and the infinite-width limit.\n\n\n\n\n\n\n\n\n\n\nRepresentational Geometry Aware Knowledge Distillation\n\n\n\nCombining shape metrics and KL divergence for knowledge distillation.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog.html",
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Notes on Generalization under infinite width regimes\n\n\n\ntheory\n\n\n\n\nGeneralization bounds, neural tangent kernels, and the infinite-width limit.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nClassifying EEG using shape measures\n\n\n\nsignal processing\n\n\n\n\nExploring representational measures for classifying EEG signals.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nRepresentational Geometry Aware Knowledge Distillation\n\n\n\nrepresentation geometry\n\n\n\n\nCombining shape metrics and KL divergence for knowledge distillation.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHow good is LEACE for fairness\n\n\n\nfairness\n\n\n\n\nBenchmarking concept erasure for intersectional bias in language model embeddings.\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\nNo matching items"
+    "text": "For random thoughts and opinions no one asked for. Also has some fun side-projects and writing I do once in a while.\n\n\n\n\n\n\n\n\n\nReviewing beans\n\n\n\nrandom\n\n\n\n\nThe beans I consume, how I brew them, and my thoughts on each.\n\n\n\n\n\n\n10 Nov 2024\n\n\n\n\n\n\n\nFavorite albums of 2023\n\n\n\nmusic\n\n\n\n\nMy favorite albums of 2023, with a few honorable mentions.\n\n\n\n\n\n\n28 Dec 2023\n\n\n\n\n\n\n\nBest music of 2022\n\n\n\nmusic\n\n\n\n\nMy favorite music of 2022, including some Nepali releases.\n\n\n\n\n\n\n26 Dec 2022\n\n\n\n\n\n\n\nP(oil)itics of Nepal\n\n\n\nwriting\n\n\n\n\nA short history of Nepal’s state-controlled oil monopoly.\n\n\n\n\n\n\n21 May 2022\n\n\n\n\n\n\n\nI wrote about AI research\n\n\n\nwriting\n\n\n\n\nA piece for the Gazelle on the epistemology of AI research.\n\n\n\n\n\n\n9 May 2022\n\n\n\n\n\n\n\nBest albums of 2021\n\n\n\nmusic\n\n\n\n\nThe albums I kept coming back to in 2021.\n\n\n\n\n\n\n16 Jan 2022\n\n\n\n\n\n\n\nThe politics of late stage republican Rome in the Augustus of Prima Porta\n\n\n\nwriting\n\n\n\n\nThe politics represented in the famous portrait statue of Augustus.\n\n\n\n\n\n\n22 Dec 2021\n\n\n\n\n\n\n\nClustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL\n\n\n\nsports\n\n\n\n\nUsing clustering and principal component analysis to explore outliers in soccer and NFL performance.\n\n\n\n\n\n\n19 Jan 2021\n\n\n\n\n\n\n\nMy favorite albums of 2020\n\n\n\nmusic\n\n\n\n\nMy favorite albums from the year of our lord 2020.\n\n\n\n\n\n\n30 Dec 2020\n\n\n\n\n\n\n\nA guide to NBA visualization using Python and NBAgrapher\n\n\n\nsports\n\n\n\n\nVisualizing player and team performance with Python and NBAgrapher.\n\n\n\n\n\n\n19 Jan 2020\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/notes/eeg/index.html",
+    "href": "research/notes/eeg/index.html",
+    "title": "Classifying EEG using shape measures",
+    "section": "",
+    "text": "Instead of intermediary representations of neural networks, which is my main research focus, in this project I experimented with representational measures for neural signals. The core idea here is to use the metric properties of shape metrics for classifying EEG signals using simple clustering and regression models. While this line of analysis has been done for individual neural signals, we wanted to explore how noisier and lower resolution signals like EEG would handle a similar analysis. The full project report can be found below!"
+  },
+  {
+    "objectID": "research/notes/eeg/index.html#background",
+    "href": "research/notes/eeg/index.html#background",
+    "title": "Classifying EEG using shape measures",
+    "section": "",
+    "text": "Instead of intermediary representations of neural networks, which is my main research focus, in this project I experimented with representational measures for neural signals. The core idea here is to use the metric properties of shape metrics for classifying EEG signals using simple clustering and regression models. While this line of analysis has been done for individual neural signals, we wanted to explore how noisier and lower resolution signals like EEG would handle a similar analysis. The full project report can be found below!"
+  },
+  {
+    "objectID": "research/notes/eeg/index.html#report",
+    "href": "research/notes/eeg/index.html#report",
+    "title": "Classifying EEG using shape measures",
+    "section": "Report",
+    "text": "Report\nRead the full report (PDF)"
+  },
+  {
+    "objectID": "research/notes/leace/index.html",
+    "href": "research/notes/leace/index.html",
+    "title": "How good is LEACE for fairness",
+    "section": "",
+    "text": "A report written as a part of the Fair & Ethical Machine Learning class at NYU Courant. LEACE (Belrose, et al.) proposed a closed form linear optimization problem that does not require any gradient computations for debiasing model embeddings across model types and sizes. Any closed-form methods are rare in today’s state of the art models, so we were interested in benchmarking LEACE, with a focus on debiasing results in a realistic natural language processing setting. We also wanted to focus on scenarios where debiasing needs to be done across multiple (intersectional) identity axes. We find that LEACE does a good job with the type of intersectional bias where groups are more distant than they should be, yet worse with the type of bias where groups are closer than they should be."
+  },
+  {
+    "objectID": "research/notes/leace/index.html#report-and-poster",
+    "href": "research/notes/leace/index.html#report-and-poster",
+    "title": "How good is LEACE for fairness",
+    "section": "Report and poster",
+    "text": "Report and poster\nRead the full report (PDF) · View the poster (PDF)"
+  },
+  {
+    "objectID": "research/papers/signatures-of-steerability/index.html",
+    "href": "research/papers/signatures-of-steerability/index.html",
+    "title": "Signatures of steerability in activation space of language models",
+    "section": "",
+    "text": "PDF · Paper · Google Scholar\nProceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers). Pages 226-239."
+  },
+  {
+    "objectID": "research/papers/open-source-research-impact/index.html",
+    "href": "research/papers/open-source-research-impact/index.html",
+    "title": "Open-source code repository attributes predict impact of computer science research",
+    "section": "",
+    "text": "PDF · Paper · Google Scholar\nProceedings of the 22nd ACM/IEEE joint conference on digital libraries. Pages 1-7."
   }
 ]

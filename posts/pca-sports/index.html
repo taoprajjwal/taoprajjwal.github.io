@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2021-01-19">
+<meta name="description" content="Using clustering and principal component analysis to explore outliers in soccer and NFL performance.">
+
+<title>Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL – Prajjwal Bhattarai</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-9eba9741403d4fa6445aded627de3dc5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Prajjwal Bhattarai</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text">Research, etc.</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/taoprajjwal"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../blog.xml"> <i class="bi bi-rss" role="img" aria-label="RSS feed">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#previous-works" id="toc-previous-works" class="nav-link active" data-scroll-target="#previous-works">Previous works</a></li>
+  <li><a href="#a-brief-introduction-to-hierarchical-clustering-and-single-linkage" id="toc-a-brief-introduction-to-hierarchical-clustering-and-single-linkage" class="nav-link" data-scroll-target="#a-brief-introduction-to-hierarchical-clustering-and-single-linkage">A brief introduction to Hierarchical Clustering and single linkage</a></li>
+  <li><a href="#clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues" id="toc-clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues" class="nav-link" data-scroll-target="#clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues"><strong>Clustering forwards from the 18-19 season across the top 5 European soccer leagues</strong></a></li>
+  <li><a href="#quarterbacks-in-the-nfl-from-2010-2019" id="toc-quarterbacks-in-the-nfl-from-2010-2019" class="nav-link" data-scroll-target="#quarterbacks-in-the-nfl-from-2010-2019"><strong>Quarterbacks in the NFL from 2010-2019</strong></a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">sports</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Using clustering and principal component analysis to explore outliers in soccer and NFL performance.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">January 19, 2021</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="image-01.png" class="img-fluid" style="width:85.0%" loading="lazy" alt="Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL — illustration 1"></p>
+<p>Outliers in sports, whether spectacular or disastrous, are always fascinating. There’s always a great story, whether it’s the glamor of 2011 Aaron Rodgers or the disappointment of 2017 Carmelo Anthony. So, in this post, I’ll be briefly summarizing a relatively easy technique to weed out the outliers and measure player performance in soccer and football.</p>
+<section id="previous-works" class="level2">
+<h2 class="anchored" data-anchor-id="previous-works">Previous works</h2>
+<p>A lot of work has been done in the analytics community with categorizing players with unsupervised learning, most of which use K-means as the clustering algorithm and leverage Principal Component Analysis to reduce dimensions and prevent the curse of dimensionality. Examples can be seen for football <a href="https://towardsdatascience.com/visualizing-different-nfl-player-styles-88ef31420539">here</a>,<a href="https://stmorse.github.io/journal/clustering-nfl-players-by-play-distributions.html">here</a> and <a href="https://www.pff.com/news/pro-forecast-pff-qb-clustering-better-way-to-evaluate-qb-performance">here</a>. Similarly, examples for soccer can be seen <a href="https://www.americansocceranalysis.com/home/2020/3/3/clustering">here</a> and <a href="https://towardsdatascience.com/clustering-fifa-players-4408a0954cb4">here</a> (This one uses ratings from EA’s FIFA video game series, which is far from the most comprehensive method to understand player performance, but the write-up is pretty good, so I had to include it). Most of the current work, the above ones included, take a bunch of stats, reduce dimensions using PCA, and do one or either of the following two things:</p>
+<ol type="1">
+<li><p>Group players based on their playing style. In football, it might be something like separating the athletic dual-threat quarterbacks like Lamar Jackson and Deshaun Watson from slower and pure passer types like Drew Brees and Tom Brady. These analyses mostly use descriptive stats (stats that do not strictly measure player performance but mostly describe the style of the player, such as age, weight, percentage of passes that are long, average shot distance)</p></li>
+<li><p>Group players based on performance. Who was the best player based on a list of concrete performative stats (stats that strictly measure performance, examples like EPA/dropback, CPOE in football, non-penalty xG, xA, passing accuracy in soccer)</p></li>
+</ol>
+<p>I’m going to group players solely based on their performance. So, I will only be using performative stats. No descriptive stats since they would just add noise to the data. I’m trying to figure out players on the edge, ideally, I would like to find a few clusters with only a few entries and one big sprawling cluster. Using k-means for this is not a great idea. k-means tends to produce compact clusters and without extreme outliers, no cluster will have only one or two points. With k-means there’s also the problem of having to specify the number of clusters before the algorithm finds the clusters, which is not ideal. Instead, we’re going to use hierarchical clustering with single linkage.</p>
+</section>
+<section id="a-brief-introduction-to-hierarchical-clustering-and-single-linkage" class="level2">
+<h2 class="anchored" data-anchor-id="a-brief-introduction-to-hierarchical-clustering-and-single-linkage">A brief introduction to Hierarchical Clustering and single linkage</h2>
+<p>For people unfamiliar with hierarchical clustering, I want to give a gentle and brief introduction in this section. <a href="https://home.deib.polimi.it/matteucc/Clustering/tutorial_html/hierarchical.html">This site</a> has a more comprehensive guide to hierarchical clustering for those interested.</p>
+<p>Hierarchical clustering, as its name suggests, forms a hierarchy of objects, with clustering being done in accordance with this hierarchy. Let’s say you have n points. It starts off with placing each point as its own node at the bottom of a tree. It takes the two closest points and links them in a way similar to building a tree. The combination of these two points essentially form a point, and the process repeats now with n-1 points. This process occurs recursively until there is just one point, in which point the tree has been built. This tree, which is called a dendrogram looks something like the picture below:</p>
+<p><img src="image-02.png" class="img-fluid" style="width:85.0%" loading="lazy" alt="Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL — illustration 2"></p>
+<p>Now, clusters can be separated by simply cutting the tree at a particular height. For instance, in the above dendrogram, if we require five clusters, we can cut the tree to form these five clusters: (2,10) (5,8,9) (1,4) (3) (6,7). The best advantage of hierarchical clustering over k-means is that we can figure out the relationship of a point with the other points in the data without having to pre-determine the number of clusters.</p>
+<p>Now, the notion of “closeness” between the point has to be based on some mathematical property. In most cases, it’s simply the Euclidean distance between the two points. When points are joined in a cluster, the closeness of the cluster has to extend the Euclidean distance has to be extended. How do we define the distance between the clusters? Is it the closest distance? Farthest? This is where single linkage comes into play. Single linkage defines the distance between clusters as the shortest distance between two points in a cluster. Single linkage forms one really big cluster in the data, since even a point with a significant distance can easily join the big cluster. The points that do not have unusually high or low values. These are the outliers we are looking for.</p>
+<p>Now that the introductions are done, let’s get started!!</p>
+</section>
+<section id="clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues" class="level2">
+<h2 class="anchored" data-anchor-id="clustering-forwards-from-the-18-19-season-across-the-top-5-european-soccer-leagues"><strong>Clustering forwards from the 18-19 season across the top 5 European soccer leagues</strong></h2>
+<p>The data was retrieved from FbRef, using their export to CSV option. In particular, FbRef has a <a href="https://fbref.com/en/comps/Big5/Big-5-European-Leagues-Stats">section</a> for the stats of all the players in the Big 5 European Leagues (La Liga, Premier League, Bundesliga, Ligue 1 and Serie A). Various types of stats like passing, shooting, and shot creation are available.</p>
+<p>The first step is to filter your dataset and determine which stats to use as features for clustering. I decided to filter the dataset and only include the forwards so that the stats would be more comparable. As mentioned above, I’ve only decided to include performative stats, aka, stats that strictly measure performance. After looking into the available stats, I decided to use the following 16 stats.(Please note that I did not perform any objective feature selection. These features were selected by me, subjectively, as what I considered as performative stats. Feel free to let me know if you disagree or have any suggestions about adding other features)</p>
+<ul>
+<li><p><strong>Passing:</strong> Short Pass Attempts, Short Pass Completion %, Medium pass Attempts, Medium Pass Competition %, Long Pass Attempts, Long pass Competition%, xA, Progressive Passes- Includes passing performance in short, medium and long passes. xA is to quantify how effective their passes are in producing a good shot. Progressive pass is an indicator of how much they move the ball upfield relative to the other players in the team.</p></li>
+<li><p><strong>Shooting: </strong>xG, G-xG: xG is an indicator measuring how many chances they get. G-xG measures the efficiency of a player’s shooting capabilities.</p></li>
+<li><p><strong>Shot Creation: </strong>SCA, GCA - Shot Creating Actions and Goal Creating Actions, pretty self-explanatory</p></li>
+<li><p><strong>Possession: </strong>Dribble Attempts, Dribble Success %, Dispossessions, Progressive Distance - Dribbling performance. Dispossessions indicate how often they lose the ball. Progressive distance is an indicator of how much the player moved the ball forward by dribbles or carries</p></li>
+</ul>
+<section id="principal-component-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="principal-component-analysis">Principal Component Analysis</h3>
+<p>For those unfamiliar with PCA, I would recommend checking <a href="https://blog.umetrics.com/what-is-principal-component-analysis-pca-and-how-it-is-used">this</a> out. I will not be going into detail about PCA here. Simply, all we’re doing with PCA is taking our data which is in 16 dimensions and reducing it to lower dimensions, while also retaining the variance in the original data. Why do we do this? Because clustering algorithms do not work well in higher dimensions. This is a common problem of working in high dimensions,<a href="https://en.wikipedia.org/wiki/Curse_of_dimensionality">the curse of dimensionality</a>.</p>
+<p>I used R’s <code>prcomp()</code> function to scale the data and perform PCA. After that I used plotted the rotation vectors in the plane of the first two principal components, which is given below</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-03.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="Rotation vectors for the sixteen features. Provides some insight and interpretation on where data points are placed in the PC1/PC2 plane, however, it is hard to isolate the effect of one particular feature"></p>
+<figcaption>Rotation vectors for the sixteen features. Provides some insight and interpretation on where data points are placed in the PC1/PC2 plane, however, it is hard to isolate the effect of one particular feature</figcaption>
+</figure>
+</div>
+<p>Now, we have to select a subset of the 16 dimensional PCA vectors to perform the actual clustering. Since we are looking to retain as much variance as possible, we can see how much variance is explained by adding each component</p>
+<p><img src="image-04.png" class="img-fluid" style="width:85.0%" loading="lazy" alt="Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL — illustration 4"></p>
+<p>As you can see from the above figure, taking the first 7 components explains more than 80% of the variation while reducing the number of dimensions by almost half! So, we will be selecting these components and performing the hierarchical clustering on them.</p>
+</section>
+<section id="clustering" class="level3">
+<h3 class="anchored" data-anchor-id="clustering">Clustering</h3>
+<p>Using the <code>hclust()</code> method and <code>cutree()</code> to cut the dendrogram into two clusters, we get the following graph.</p>
+<p>(Note that these graphs have high resolutions and are automatically resized for this post. To see the picture more clearly, click on the image and zoom in)</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-05.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="Hcluster with k=2. Messi is the only outlier"></p>
+<figcaption>Hcluster with k=2. Messi is the only outlier</figcaption>
+</figure>
+</div>
+<p>As a Barcelona and Messi fan, few things please me as much as this picture. Another collection for r/TopRightMessi (great sub btw).</p>
+<p>Messi supremacy aside, it’s also interesting to note the other visual outliers. Neymar and Mbappe are obvious outliers, with Neymar closer to Messi, which intuitively makes sense. Messi and Neymar sometimes play deep, are excellent dribbles, and are great at creating shots and assists. Mbappe meanwhile is a clinical finisher and a dribbler. Leveraging the interpretability of the rotation vector, their positions in the graphs somewhat make sense. Mbappe has the highest npXG and has the fourth-highest G-xG. Indeed, if we increase the number of clusters to 4, we have Messi, Neymar and Mbappe each in their own cluster and the rest are in one big cluster</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-06.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="Hcluster with k=4. Outliers include Messi, Neymar and Mbappe"></p>
+<figcaption>Hcluster with k=4. Outliers include Messi, Neymar and Mbappe</figcaption>
+</figure>
+</div>
+<p>It’s important to note that it’s tricky to isolate the effect of one or even a few variables on where a point is placed in the PC1/PC2 plane, and since the PC1/PC2 plane does not accurately represent the actual distribution of the data we are clustering with, the visual method of separating the clusters can be a bit misleading. For instance, with <code>k=5</code>, we could expect one of the points on the right edge like Eden Hazard, Papu Gomez, Josip Iličić, or Jadon Sancho to be the next singleton cluster.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-07.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="Hcluster with k=5, Joaquin Correa is the surprisingly the next outlier"></p>
+<figcaption>Hcluster with k=5, Joaquin Correa is the surprisingly the next outlier</figcaption>
+</figure>
+</div>
+<p>However, it’s actually Joaquin Correa, who’s at the upper right of the big cluster, colored in red. Why? I’m not exactly sure, but Correa does have significantly above average stats. He’s 6th in Long pass %, 10th in Short pass %, 11th in SCA, 14th in GCA, 24th in Progressive Distance. In fact, he’s consistently over the mean in 12 of the 16 features. (Messi and Neymar, for comparison, are above average on an astounding fifteen stats; Mbappe is above average on twelve stats) These disparities above the mean probably add up over the PCA dimensions. This case could be a classic case of more variance being hidden in the other 5 PCA components besides PCA1 and PCA2.</p>
+</section>
+</section>
+<section id="quarterbacks-in-the-nfl-from-2010-2019" class="level2">
+<h2 class="anchored" data-anchor-id="quarterbacks-in-the-nfl-from-2010-2019"><strong>Quarterbacks in the NFL from 2010-2019</strong></h2>
+<p>I thought it would be interesting to replicate this analysis for the NFL, where advanced statistics are a bit more common. NFL is also an interesting case because the disparity in talent a performance amongst the quarterbacks is not much; if you’re bad you’re not getting significant playing times at all. So, an outlier would be harder to find than compared to soccer.</p>
+<p>Using <a href="https://github.com/mrcaseb/nflfastR">nflfastr</a>, I scraped the play by play data from 2010 to 2019, and perform the same analysis on quarterbacks. I filtered the dataset to only included quarterbacks that had at least 200 dropbacks in the season. A dropback is simply when a quarterback drops back to pass (Rushing plays by a Running Back not included). The statistics I’ve included are:</p>
+<ul>
+<li><p><strong>EPA/dropback</strong>, <strong>EPA success rate</strong>: Based on the expected points models of nflfastr, this is an indicator of how much points a quarterback generates each time they drop back. EPA success rate measures how often they contribute positively to the team</p></li>
+<li><p><strong>Completion Rate: </strong>Passes completed/ Total Passes. Measures efficiency.</p></li>
+<li><p><strong>Fumble Rate, Sack Rate</strong>, <strong>Interception Rate</strong>: Self-explanatory. The lower the better</p></li>
+<li><p><strong>Touchdown Rate: </strong>Touchdown Passes/ Total Passes. A rough measure of how many passes are needed for a touchdown</p></li>
+<li><p><strong>Air EPA/ Yards After Catch (YAC) EPA: </strong>Air EPA is a measure of how much Expected Points the QB added just due to this pass. YAC EPA is the EPA after the receiver catches the ball and runs. Both of these are normalized per completion.</p></li>
+<li><p><strong>Air Yards Per Completion: </strong>Average pass length.</p></li>
+<li><p><strong>Carries Per Game: </strong>For QB rushes, self-explanatory</p></li>
+<li><p><strong>Yards Per Carry, Rushing EPA Per Carry</strong>: How beneficial a rush is for the team, both in raw yardage and the EPA</p></li>
+</ul>
+<section id="principal-component-analysis-1" class="level3">
+<h3 class="anchored" data-anchor-id="principal-component-analysis-1"><strong>Principal Component Analysis</strong></h3>
+<p>Using <code>prcomp()</code>, PCA on the 13 features results in the following rotation vector in the PC1/PC2 plane are given below:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-08.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="Rotation vectors for the 13 features on the PC1/PC2 plane"></p>
+<figcaption>Rotation vectors for the 13 features on the PC1/PC2 plane</figcaption>
+</figure>
+</div>
+<p>From the variance plot, we can see that taking the first six features retains about 85% of the variance. So, we will be using the first six components for clustering</p>
+</section>
+<section id="clustering-1" class="level3">
+<h3 class="anchored" data-anchor-id="clustering-1">Clustering</h3>
+<p>With <code>hclust()</code> and <code>k=2</code>, we get the following graph</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-09.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="k=2, with Tim Tebow as the outlier"></p>
+<figcaption>k=2, with Tim Tebow as the outlier</figcaption>
+</figure>
+</div>
+<p>And….it’s Tim Tebow. Of course, any talk of outliers amongst NFL quarterbacks would be incomplete without Tim Tebow’s short-lived but infamous NFL career. The eye test would approve Tebow’s 2011 season as an outlier as well. There’s Tim, right on the bottom left, miles away from the central cluster. Why is he there, with no one remotely close? Primarily because of air yards. Tebow’s 28 yards per completion leads the way amongst all the quarterbacks in the decade, the guy behind him is Josh Allen in 2018 with 20 yards per completion. Of course, Tebow also ranks dead last in completion rate and has the highest air EPA/completion which sets him apart from Allen. Surprisingly, Tebow was average in almost other stats, his outlier status overwhelmingly depends upon the way he threw (and occasionally completed) long passes.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-10.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="k=3. 2016 Goff and 2011 Tebow are the outliers"></p>
+<figcaption>k=3. 2016 Goff and 2011 Tebow are the outliers</figcaption>
+</figure>
+</div>
+<p>Now, with<code>k=3</code>, the next outlier is Jared Goff in 2016. Goff’s rookie season was terrible, being described as <a href="https://www.turfshowtimes.com/2017/6/21/15831168/la-rams-qb-jared-goff-2016">“technically the worst quarterback in the last 15 years”</a>. This is clear from his stats. Goff has the worst EPA/dropback, success rate, and second-worst rushing EPA/carry. Goff is below average in all but two stats. The ones he’s above average? YAC EPA and Interception rate. Not a good start to his career. Luckily, Goff turned out ok I guess; while he isn’t dazzling breaking records, he did get to the Superbowl and has been selected to multiple Pro- Bowls.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="image-11.png" class="img-fluid figure-img" style="width:85.0%" loading="lazy" alt="k=5. 2015 Peyton Manning and 2017 Brian Hoyer are the new additions"></p>
+<figcaption>k=5. 2015 Peyton Manning and 2017 Brian Hoyer are the new additions</figcaption>
+</figure>
+</div>
+<p>Now, the next group of outliers is a little bit unexpected. From the eye test of the PC1/PC2 plane, I was expecting a positive outlier, maybe a 2013 Peyton Manning or 2019 Drew Brees. We got Manning alright, but surprisingly it was 2015 Peyton Manning. With <code>k=5,</code> Peyton’s 2015 and Brian Hoyer’s 2017 come out as the outliers. While both Hoyer and Peyton don’t have great EPA/dropback, success rate or completion percentage, they do exceptionally well as rushing EPA/carry, especially as quarterbacks that are traditionally not considered good runners. Of course, they didn’t do it much, but when they did, it was lethal. Peyton was averaging one carry per game with an EPA per carry of 2.23 while Hoyer was slightly ahead of him at 2.68. They did not have exceptional seasons in the traditional sense, but poor passing performance and effective rushing performance is probably why they are here.</p>
+<p>You may have noticed one thing that’s different between soccer and NFL. Most of the soccer outliers were positive outliers, however, it seems to be the opposite in the NFL. Is this because it’s harder to be a positive outlier in the NFL than in soccer? Soccer stats are also more individualized and less dependent upon the team around the player; a soccer player’s stats do not get penalized if the team around him is not great in comparison to an NFL quarterback. For instance, take soccer stats like dribbling success, progressive distance, or passing percentage. Sure, having good players around you always helps, but Messi would be great at those stats whether he plays for Barcelona or Norwich City. He might not get as many goals or assists as he does in Barcelona, but I think his xG, xA, SCA at the least would still be great. The stats in the NFL, however, are more dependent on the team around a quarterback. A QB cannot register a positive EPA without another of his teammate making a play. Add to this the role of the offensive line and the playmaking style of the offensive coordinator, and we can see how having an exceptionally high EPA is not always under the QB’s control.</p>
+<p>In fact, for<code>k=10</code>, you get the season that most people would consider a positively exceptional season, Drew Brees in 2018. Before that you get Hoyer again in 2016 (<code>k=6</code>), Teddy Bridgewater in 2019 (<code>k=7</code>, Very high YAC/completion, possibly due to Michael Thomas’ exceptional season), John Skelton in 2012<code>(k=8,</code>I have no idea who this guy is…seems like he was terrible though) and Josh Allen in 2018 (<code>k=8</code>, high Air EPA, air yards per completion, basically a more stable version of Tebow). The graphs for each of these is included in the <a href="https://github.com/taoprajjwal/PCA_Clustering">Github Repo</a>.</p>
+<p>I think one of the coolest thing about this method is that you get players that you wouldn’t necessarily associate as being an outlier just from watching them play. Of course, the relative lack of interpretability means that this would probably not be the best method for transfer or trade decisions, but, as a fan, it’s a great way to interact with sports data and explore the lesser-known, yet fascinating season and careers in sports.</p>
+<hr>
+<p><em>The dataset, code and additional graphs used in making this blog post can be found in the </em><a href="https://github.com/taoprajjwal/PCA_Clustering">Github Repo</a><em>.</em></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/taoprajjwal\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Prajjwal Bhattarai</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ">
+<p>Scholar</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/taoprajjwal">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../blog.xml">
+<p>RSS</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

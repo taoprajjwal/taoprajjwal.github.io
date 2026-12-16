@@ -1,31 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://taoprajjwal.github.io/artifacts.html</loc>
-    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
+    <loc>https://taoprajjwal.github.io/research/papers/geometry-aware-distillation/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/papers/polyphony/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/papers/feature-recovery-personas/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/notes/distillation/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.398Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/notes/mathdl/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.405Z</lastmod>
   </url>
   <url>
     <loc>https://taoprajjwal.github.io/index.html</loc>
-    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
+    <lastmod>2026-12-16T12:00:35.329Z</lastmod>
   </url>
   <url>
-    <loc>https://taoprajjwal.github.io/posts/leace/index.html</loc>
-    <lastmod>2026-12-16T11:19:38.285Z</lastmod>
+    <loc>https://taoprajjwal.github.io/posts/ai-research/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.329Z</lastmod>
   </url>
   <url>
-    <loc>https://taoprajjwal.github.io/posts/eeg/index.html</loc>
-    <lastmod>2026-12-16T11:19:38.281Z</lastmod>
+    <loc>https://taoprajjwal.github.io/posts/best-albums-2021/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.335Z</lastmod>
   </url>
   <url>
-    <loc>https://taoprajjwal.github.io/posts/mathdl/index.html</loc>
-    <lastmod>2026-12-16T11:19:38.288Z</lastmod>
+    <loc>https://taoprajjwal.github.io/posts/favorite-albums-2020/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.337Z</lastmod>
   </url>
   <url>
-    <loc>https://taoprajjwal.github.io/posts/distillation/index.html</loc>
-    <lastmod>2026-12-16T11:19:38.281Z</lastmod>
+    <loc>https://taoprajjwal.github.io/posts/politics-of-oil-nepal/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.384Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/reviewing-beans/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.396Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/pca-sports/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.383Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/best-music-2022/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.337Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/augustus-prima-porta/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.333Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/nba-visualization/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.348Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/favorite-albums-2023/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.346Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research.html</loc>
+    <lastmod>2026-12-16T12:00:35.396Z</lastmod>
   </url>
   <url>
     <loc>https://taoprajjwal.github.io/blog.html</loc>
-    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
+    <lastmod>2026-12-16T12:00:35.329Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/notes/eeg/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.398Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/notes/leace/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.401Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/papers/signatures-of-steerability/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/research/papers/open-source-research-impact/index.html</loc>
+    <lastmod>2026-12-16T12:00:35.408Z</lastmod>
   </url>
 </urlset>

@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -45,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5fa68db06a94104be313f59de93d520.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9eba9741403d4fa6445aded627de3dc5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,11 +75,64 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-recent-writing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      page: 3,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-recent-writing'] = new List('listing-recent-writing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -94,12 +149,12 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./blog.html"> 
-<span class="menu-text">Blog</span></a>
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research, etc.</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./artifacts.html"> 
-<span class="menu-text">Artifacts</span></a>
+    <a class="nav-link" href="./blog.html"> 
+<span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/taoprajjwal"> <i class="bi bi-github" role="img" aria-label="GitHub">
@@ -120,44 +175,112 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-jolla">
-  <img src="profile.jpg" alt="Portrait of Prajjwal Bhattarai" class="about-image
-  round " style="height: 9em; width: 9em;">
- <header id="title-block-header" class="quarto-title-block default">
+<main class="content page-columns page-full column-page" id="quarto-document-content" tabindex="-1">
+
+
+
+
+<div class="quarto-about-solana column-page">
+  <div class="about-entity">
+    <div class="entity-contents">
+      <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Prajjwal Bhattarai</h1>
 </div>
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
   </div>
-</header><main class="content" id="quarto-document-content" tabindex="-1">
-<p>Machine learning, representation geometry, and signal processing.</p>
+</header> 
+      <div class="about-contents"><div id="intro">
+<p>I work on machine learning, representation geometry, and language models.</p>
+<p><a href="./research.html">Research, etc.</a> · <a href="./blog.html">Blog</a> · <a href="https://github.com/taoprajjwal">GitHub</a> · <a href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ">Scholar</a></p>
+</div></div>
+    </div>
+    <img src="profile.jpg" alt="Portrait of Prajjwal Bhattarai" class="about-image
+  rounded " style="width: 12em;">
+  </div>
+</div>
 
-
-</main> 
-  <hr class="about-sep">
-   <div class="about-links">
-  <a href="/blog.html" class="about-link" rel="" target="">
-     <span class="about-link-text">Blog</span>
-  </a>
-  <a href="/artifacts.html" class="about-link" rel="" target="">
-     <span class="about-link-text">Artifacts</span>
-  </a>
-  <a href="https://github.com/taoprajjwal" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ" class="about-link" rel="" target="">
-    <i class="bi bi-mortarboard"></i>
-     <span class="about-link-text">Scholar</span>
-  </a>
+<section id="research-etc." class="level2">
+<h2 data-anchor-id="research-etc.">Research, etc.</h2>
+<p><a href="./research.html">Papers, reports, and miscellaneous projects</a> — work on language models, representational alignment, and more.</p>
+</section>
+<section id="latest-writing" class="level2">
+<h2 data-anchor-id="latest-writing">Latest writing</h2>
+<div id="listing-recent-writing" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="cmFuZG9t" data-listing-date-sort="1731196800000" data-listing-file-modified-sort="1797422435396" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="868">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/reviewing-beans/index.html" class="no-external-icon">Reviewing beans</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/reviewing-beans/index.html" class="no-external-icon">
+<p>The beans I consume, how I brew them, and my thoughts on each.</p>
+</a>
 </div>
 </div>
- <!-- /main -->
+<div class="metadata">
+<a href="./posts/reviewing-beans/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 2024
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="bXVzaWM=" data-listing-date-sort="1703721600000" data-listing-file-modified-sort="1797422435346" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="664">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/favorite-albums-2023/index.html" class="no-external-icon">Favorite albums of 2023</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/favorite-albums-2023/index.html" class="no-external-icon">
+<p>My favorite albums of 2023, with a few honorable mentions.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/favorite-albums-2023/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 2023
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="bXVzaWM=" data-listing-date-sort="1672012800000" data-listing-file-modified-sort="1797422435337" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="505">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/best-music-2022/index.html" class="no-external-icon">Best music of 2022</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/best-music-2022/index.html" class="no-external-icon">
+<p>My favorite music of 2022, including some Nepali releases.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/best-music-2022/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 2022
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p><a href="./blog.html">Browse all articles →</a></p>
+
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
@@ -628,6 +751,35 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Prajjwal Bhattarai</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=NFX0K7sAAAAJ">
+<p>Scholar</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/taoprajjwal">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./blog.xml">
+<p>RSS</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
