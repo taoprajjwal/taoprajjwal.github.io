@@ -10,7 +10,7 @@
 <atom:link href="https://taoprajjwal.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Research notes on machine learning, signal processing and computational social science.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 15 Dec 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Notes on Generalization under infinite width regimes</title>
   <link>https://taoprajjwal.github.io/posts/mathdl/</link>
@@ -31,54 +31,7 @@
  ]]></description>
   <category>theory</category>
   <guid>https://taoprajjwal.github.io/posts/mathdl/</guid>
-  <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Representational Geometry Aware Knowledge Distillation</title>
-  <link>https://taoprajjwal.github.io/posts/distillation/</link>
-  <description><![CDATA[ 
-
-
-
-
-<section id="background" class="level2">
-<h2 class="anchored" data-anchor-id="background">Background</h2>
-<p>The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in <a href="https://openreview.net/forum?id=L9JM-pxQOl">Williams, et al.</a>. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!</p>
-</section>
-<section id="report" class="level2">
-<h2 class="anchored" data-anchor-id="report">Report</h2>
-<p><a href="report.pdf">Read the full report (PDF)</a></p>
-<p><em>Originally shared on Notion; migrated here on 16 December 2026.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>representation geometry</category>
-  <guid>https://taoprajjwal.github.io/posts/distillation/</guid>
-  <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>How good is LEACE for fairness</title>
-  <link>https://taoprajjwal.github.io/posts/leace/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>A report written as a part of the Fair &amp; Ethical Machine Learning class at NYU Courant. LEACE (<a href="https://arxiv.org/pdf/2306.03819">Belrose, et al.</a>) proposed a closed form linear optimization problem that does not require any gradient computations for debiasing model embeddings across model types and sizes. Any closed-form methods are rare in today’s state of the art models, so we were interested in benchmarking LEACE, with a focus on debiasing results in a realistic natural language processing setting. We also wanted to focus on scenarios where debiasing needs to be done across multiple (intersectional) identity axes. We find that LEACE does a good job with the type of intersectional bias where groups are more distant than they should be, yet worse with the type of bias where groups are closer than they should be.</p>
-<section id="report-and-poster" class="level2">
-<h2 class="anchored" data-anchor-id="report-and-poster">Report and poster</h2>
-<p><a href="report.pdf">Read the full report (PDF)</a> · <a href="poster.pdf">View the poster (PDF)</a></p>
-<p><em>Originally shared on Notion; migrated here on 16 December 2026.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>fairness</category>
-  <guid>https://taoprajjwal.github.io/posts/leace/</guid>
-  <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Classifying EEG using shape measures</title>
@@ -103,7 +56,54 @@
  ]]></description>
   <category>signal processing</category>
   <guid>https://taoprajjwal.github.io/posts/eeg/</guid>
-  <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Representational Geometry Aware Knowledge Distillation</title>
+  <link>https://taoprajjwal.github.io/posts/distillation/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="background" class="level2">
+<h2 class="anchored" data-anchor-id="background">Background</h2>
+<p>The core idea of this project was to replace the classical probabilistic divergence measure (forward/reverse KL most commonly) used in knowledge distillation pipelines with a measure of intermediate representational similarity, which can effectively be back propagated through. We ended up working with generalized (linear) shape metrics as formulated in <a href="https://openreview.net/forum?id=L9JM-pxQOl">Williams, et al.</a>. To compare with divergence measures, we stick to the last layer of a BERT-like model. We showed performance improvements on a series of tasks on a Polish benchmark, when shape metrics and KL divergences are used together for knowledge distillation. Check out the report we made for a class project below for more details!</p>
+</section>
+<section id="report" class="level2">
+<h2 class="anchored" data-anchor-id="report">Report</h2>
+<p><a href="report.pdf">Read the full report (PDF)</a></p>
+<p><em>Originally shared on Notion; migrated here on 16 December 2026.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <category>representation geometry</category>
+  <guid>https://taoprajjwal.github.io/posts/distillation/</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>How good is LEACE for fairness</title>
+  <link>https://taoprajjwal.github.io/posts/leace/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>A report written as a part of the Fair &amp; Ethical Machine Learning class at NYU Courant. LEACE (<a href="https://arxiv.org/pdf/2306.03819">Belrose, et al.</a>) proposed a closed form linear optimization problem that does not require any gradient computations for debiasing model embeddings across model types and sizes. Any closed-form methods are rare in today’s state of the art models, so we were interested in benchmarking LEACE, with a focus on debiasing results in a realistic natural language processing setting. We also wanted to focus on scenarios where debiasing needs to be done across multiple (intersectional) identity axes. We find that LEACE does a good job with the type of intersectional bias where groups are more distant than they should be, yet worse with the type of bias where groups are closer than they should be.</p>
+<section id="report-and-poster" class="level2">
+<h2 class="anchored" data-anchor-id="report-and-poster">Report and poster</h2>
+<p><a href="report.pdf">Read the full report (PDF)</a> · <a href="poster.pdf">View the poster (PDF)</a></p>
+<p><em>Originally shared on Notion; migrated here on 16 December 2026.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <category>fairness</category>
+  <guid>https://taoprajjwal.github.io/posts/leace/</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

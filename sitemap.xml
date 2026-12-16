@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://taoprajjwal.github.io/blog.html</loc>
-    <lastmod>2026-12-16T11:10:56.083Z</lastmod>
+    <loc>https://taoprajjwal.github.io/artifacts.html</loc>
+    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
   </url>
   <url>
     <loc>https://taoprajjwal.github.io/index.html</loc>
-    <lastmod>2026-12-16T11:10:56.083Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taoprajjwal.github.io/posts/distillation/index.html</loc>
-    <lastmod>2026-12-16T11:13:13.899Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taoprajjwal.github.io/posts/mathdl/index.html</loc>
-    <lastmod>2026-12-16T11:13:13.898Z</lastmod>
+    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
   </url>
   <url>
     <loc>https://taoprajjwal.github.io/posts/leace/index.html</loc>
-    <lastmod>2026-12-16T11:13:13.898Z</lastmod>
+    <lastmod>2026-12-16T11:19:38.285Z</lastmod>
   </url>
   <url>
     <loc>https://taoprajjwal.github.io/posts/eeg/index.html</loc>
-    <lastmod>2026-12-16T11:13:13.899Z</lastmod>
+    <lastmod>2026-12-16T11:19:38.281Z</lastmod>
   </url>
   <url>
-    <loc>https://taoprajjwal.github.io/artifacts.html</loc>
-    <lastmod>2026-12-16T11:13:13.899Z</lastmod>
+    <loc>https://taoprajjwal.github.io/posts/mathdl/index.html</loc>
+    <lastmod>2026-12-16T11:19:38.288Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/posts/distillation/index.html</loc>
+    <lastmod>2026-12-16T11:19:38.281Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taoprajjwal.github.io/blog.html</loc>
+    <lastmod>2026-12-16T11:19:38.280Z</lastmod>
   </url>
 </urlset>
