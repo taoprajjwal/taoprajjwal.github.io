@@ -17,7 +17,7 @@ The preparation environment has Quarto at `/Users/pb2276/.local/opt/quarto-1.11.
 
 ## Publish
 
-GitHub Pages serves the generated site from `gh-pages`. A push to `main` triggers **Quarto Publish**, which renders the source and updates that branch. Generated files stay out of the source branch. `_publish.yml` records the verified GitHub Pages destination after the first successful local publish.
+GitHub Pages serves the generated site from `gh-pages`. A push to `main` triggers **Quarto Publish**, which renders the source and updates that branch. Generated files stay out of the source branch. Quarto 1.11.9 detects this destination from the Git remote and existing `gh-pages` branch; no `_publish.yml` is needed. Adding the same destination there would create duplicate publish targets.
 
 The first publish replaced the Notion redirect on 16 December 2026 using the existing authenticated SSH remote. The old redirect and previous generated site remain in Git history (`f23ddc0` on `gh-pages`).
 
