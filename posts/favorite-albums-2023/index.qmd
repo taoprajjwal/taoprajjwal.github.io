@@ -1,0 +1,79 @@
+---
+title: "Favorite albums of 2023"
+description: "My favorite albums of 2023, with a few honorable mentions."
+date: 2023-12-28
+categories: ["music"]
+source-url: "https://taoprajjwal.notion.site/Favorite-albums-of-2023-3ef88f1ed759428b9a3707c6f7fc57e3"
+---
+
+With the start of my grad program this August, I have had less time to dig deep into the lore of the albums I like. So, this year’s list will be less informative than my already uninformative lists. I’ve also been less online (thankfully), so this might be my most original list to date. Yayy!!
+
+The code I wrote for scarping my top played songs broke (RIP), and I would rather do something more fun than dig through Lastfm’s broken API.  But can’t skimp out on the only yearly tradition I have going! Instead, here’s my Spotify wrapped and lastfm yearly report. I leave any inferences on the differences between them as an exercise to the reader.(tldr; Spotify doesn’t count December streams and generally sucks for analytics. Don’t trust your wrapped, folks!)
+
+![](image-01.png){fig-alt="Favorite albums of 2023 — illustration 1" width=55% loading=lazy}
+
+![](image-02.png){fig-alt="Favorite albums of 2023 — illustration 2" width=55% loading=lazy}
+
+Before moving into the list proper, I implore anyone who hasn’t heard of them to go listen to [Gauley Bhai’s Joro album](https://open.spotify.com/album/5NZQMCVRrH98PwKonS4wRy?si=yy_eU9uUQea19Q87Y3z5ug). It’s from 2019, but this past year, it has become one of my favorite albums. The album is like if Jhalak Man Gandarbha, Mdou Moctar and Black midi collabed on an album. Insanely fun while retaining a distinctly Nepali character. Amazing record, amazing band, can’t wait for what they have coming next.
+
+Anyway, honorable mentions to Paramore - This is Why, Black Country, New Road - Live At Bush Hall,  Indigo De Souza - All of This Will End and Slowdive - everything is alive.
+
+### 10. Jeff Rosenstock - HELLMODE
+
+Classic Jeff; bangers after bangers after bangers. I saw him live this year and my man has energy dripping throughout a 2hr set. Gotta respect that.
+
+![](image-03.png){fig-alt="Favorite albums of 2023 — illustration 3" width=55% loading=lazy}
+
+### 9. Wednesday - Rat Saw Good
+
+Not sure where I saw this, but this album is best described as shoegaze+country. I love the writing & stories in some of the songs (Quarry and Formula One are heartbreaking).
+
+![](image-04.png){fig-alt="Favorite albums of 2023 — illustration 4" width=55% loading=lazy}
+
+### 8.  Joanna Sternberg - I’ve Got Me
+
+Love the comps to Joanna Newsom.
+
+![](image-05.png){fig-alt="Favorite albums of 2023 — illustration 5" width=55% loading=lazy}
+
+### 7.  Sufjan Stevens - Javelin
+
+I don’t think this is a sad album, (not in the same way as Carrie & Lowell for eg), but I think the context surrounding the album makes it so much more tragic. It has the same intricacies, experimentation and beautiful songwriting that is characteristic of Sufjan. Can’t say this has been on rotation for too much, but you gotta appreicate the artistry.
+
+![](image-06.png){fig-alt="Favorite albums of 2023 — illustration 6" width=55% loading=lazy}
+
+### 6. Caroline Polachek - Desire, I Want to Turn Into You
+
+I will concede that this album has a few duds but the highs make up for it. Pretty in Possible and Bunny are absolute bangers. Great voice, great synths, love Caroline!
+
+![](image-07.png){fig-alt="Favorite albums of 2023 — illustration 7" width=55% loading=lazy}
+
+### 5.  Mad Honey - Satellite Aphrodite
+
+God bless r/indieheads’s new release threads. Satellite Aphrodite is a combination of dreamy, shoegazy sounds that make you feel things. Kamakura is an excellent song. Super underrated band!!
+
+![](image-08.png){fig-alt="Favorite albums of 2023 — illustration 8" width=55% loading=lazy}
+
+### 4. Wild Nothing - Hold
+
+I’m a sucker for a good synth pop album. This is a great combo of nice poppy synth tunes with some great dreamy ones. I loved the Hatchie feat and The Bodybuilder is a great track!
+
+![](image-09.png){fig-alt="Favorite albums of 2023 — illustration 9" width=55% loading=lazy}
+
+### 3.  Geese - 3D Country
+
+Weird and experimental in all the ways that I love. I love the vocals, love the esoteric genre combinations. It’s groovy, chaotic and goofy.
+
+![](image-10.png){fig-alt="Favorite albums of 2023 — illustration 10" width=55% loading=lazy}
+
+### 2.  Hotline TNT - Cartwheel
+
+Great shoegaze! Nothing else to say.
+
+![](image-11.png){fig-alt="Favorite albums of 2023 — illustration 11" width=55% loading=lazy}
+
+### 1 Lemon Twigs - Everything Harmony
+
+I love the Beach Boys! I love good, catchy harmonies that also make me want to cry. This album has all of that. I love the Beach Boys!
+
+![](image-12.png){fig-alt="Favorite albums of 2023 — illustration 12" width=55% loading=lazy}

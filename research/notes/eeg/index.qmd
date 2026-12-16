@@ -1,8 +1,10 @@
 ---
 title: "Classifying EEG using shape measures"
 description: "Exploring representational measures for classifying EEG signals."
-date: 2026-12-16
 categories: ["signal processing"]
+aliases:
+  - /posts/eeg/index.html
+  - /classifying-eeg-using-shape-measures.html
 ---
 
 ## Background
@@ -13,4 +15,3 @@ Instead of intermediary representations of neural networks, which is my main res
 
 [Read the full report (PDF)](report.pdf)
 
-*Originally shared on Notion; migrated here on 16 December 2026.*

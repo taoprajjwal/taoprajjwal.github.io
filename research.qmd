@@ -1,0 +1,34 @@
+---
+title: "Research, etc."
+aliases:
+  - /artifacts.html
+toc: false
+listing:
+  - id: paper-list
+    contents: research/papers
+    type: default
+    sort: "date desc"
+    fields: [date, title, description]
+    date-format: "YYYY"
+    categories: false
+  - id: note-list
+    contents: research/notes
+    type: default
+    sort: title
+    fields: [title, description]
+    categories: false
+---
+
+## Papers
+
+Publications and preprints. See also [Google Scholar](https://scholar.google.com/citations?user=NFX0K7sAAAAJ).
+
+::: {#paper-list}
+:::
+
+## Reports & miscellaneous projects
+
+Class projects, reports, and other research notes.
+
+::: {#note-list}
+:::

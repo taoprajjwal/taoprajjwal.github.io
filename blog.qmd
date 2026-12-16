@@ -4,7 +4,11 @@ listing:
   contents: posts
   sort: "date desc"
   type: default
+  fields: [date, title, description, categories]
+  date-format: "D MMM YYYY"
   categories: true
   feed: true
-page-layout: full
+  page-size: 10
 ---
+
+For random thoughts and opinions no one asked for. Also has some fun side-projects and writing I do once in a while.

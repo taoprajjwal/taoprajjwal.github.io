@@ -1,2 +1,4 @@
 execute:
   freeze: true
+toc: true
+toc-depth: 2

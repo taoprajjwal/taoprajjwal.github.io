@@ -1,0 +1,15 @@
+---
+title: "Signatures of steerability in activation space of language models"
+paper-authors: ["Prajjwal Bhattarai", "Tuka Alhanai"]
+date: 2026-11-01
+date-format: "YYYY"
+description: "Prajjwal Bhattarai, Tuka Alhanai. IJCNLP–AACL 2026 · Short Papers"
+venue: "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers)"
+source-url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:zYLM7Y9cAGgC"
+---
+
+[PDF](https://aclanthology.org/2026.aacl-short.18.pdf) · [Paper](https://aclanthology.org/2026.aacl-short.18/) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:zYLM7Y9cAGgC)
+
+Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers). Pages 226-239.
+
+<!-- Add an overview, figures, results, code, data, and other project resources here as they become available. Keep assets beside this file. -->

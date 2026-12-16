@@ -1,0 +1,121 @@
+{
+  "imported": [
+    {
+      "title": "Reviewing beans",
+      "path": "posts/reviewing-beans/index.qmd",
+      "date": "2024-11-10",
+      "category": "random",
+      "source": "https://taoprajjwal.notion.site/Reviewing-beans-f6949bbf5b87412483626e04cb201ac5",
+      "text_blocks": 31,
+      "images": 7,
+      "body_sha256": "2215dc5168ee9ce5448e1fca60c6d5c6e6aa4ca45a455962a366737ada9286aa"
+    },
+    {
+      "title": "Favorite albums of 2023",
+      "path": "posts/favorite-albums-2023/index.qmd",
+      "date": "2023-12-28",
+      "category": "music",
+      "source": "https://taoprajjwal.notion.site/Favorite-albums-of-2023-3ef88f1ed759428b9a3707c6f7fc57e3",
+      "text_blocks": 24,
+      "images": 12,
+      "body_sha256": "bd38a87f56d6b84e8972718bea4f623aed0be293987eee07c5615d167ebf1d5b"
+    },
+    {
+      "title": "Best music of 2022",
+      "path": "posts/best-music-2022/index.qmd",
+      "date": "2022-12-26",
+      "category": "music",
+      "source": "https://taoprajjwal.notion.site/Best-music-of-2022-96ebe207074c4b8b8ea8d7f957afc32f",
+      "text_blocks": 21,
+      "images": 10,
+      "body_sha256": "9c91b01ac5db76983f4154940ced4429d69633d5e1d3f2dd0c785f52320b3c3c"
+    },
+    {
+      "title": "P(oil)itics of Nepal",
+      "path": "posts/politics-of-oil-nepal/index.qmd",
+      "date": "2022-05-21",
+      "category": "writing",
+      "source": "https://taoprajjwal.notion.site/P-oil-itics-of-Nepal-cbe45d36c2e1483e8762adfb84bbda6b",
+      "text_blocks": 5,
+      "images": 1,
+      "body_sha256": "c92688483852a2def03fd5ec40ed91fd26013224f2351df0a5450b707f717ca0"
+    },
+    {
+      "title": "I wrote about AI research",
+      "path": "posts/ai-research/index.qmd",
+      "date": "2022-05-09",
+      "category": "writing",
+      "source": "https://taoprajjwal.notion.site/I-wrote-about-AI-research-73eaf518b4564c66a9ee175d1253ee14",
+      "text_blocks": 2,
+      "images": 0,
+      "body_sha256": "93f9afe310f89c0ca183b9c4ef294deb23d5c0118812914506fdbda2e2fe9c7b"
+    },
+    {
+      "title": "Best albums of 2021",
+      "path": "posts/best-albums-2021/index.qmd",
+      "date": "2022-01-16",
+      "category": "music",
+      "source": "https://taoprajjwal.notion.site/Best-albums-of-2021-c8f5002c44364265b49922c409bd048f",
+      "text_blocks": 21,
+      "images": 1,
+      "body_sha256": "e58876f78bc743a862a60fba5be68662fd306396d339945f09bc49f8f868befa"
+    },
+    {
+      "title": "The politics of late stage republican Rome in the Augustus of Prima Porta",
+      "path": "posts/augustus-prima-porta/index.qmd",
+      "date": "2021-12-22",
+      "category": "writing",
+      "source": "https://taoprajjwal.notion.site/The-politics-of-late-stage-republican-Rome-in-the-Augustus-of-Prima-Porta-a55c90ef4c3146409732416cd5cffcc8",
+      "text_blocks": 7,
+      "images": 2,
+      "body_sha256": "47fe1dcfdab802ed21515b6e38375a81c13ed7b6d56922009fc8a55366cb2d63"
+    },
+    {
+      "title": "Clustering and Principal Component Analysis: An super simple unsupervised learning method for evaluating player performance and measuring outliers in soccer and NFL",
+      "path": "posts/pca-sports/index.qmd",
+      "date": "2021-01-19",
+      "category": "sports",
+      "source": "https://taoprajjwal.notion.site/Clustering-and-Principal-Component-Analysis-An-super-simple-unsupervised-learning-method-for-evalua-47c0ae074cb34e14ad2ce690ba6271b6",
+      "text_blocks": 62,
+      "images": 11,
+      "body_sha256": "f1b7e077376d91d7c4f5dc096c57c2a06c7cb0f98947b26d0f19c42a14ed82ee"
+    },
+    {
+      "title": "My favorite albums of 2020",
+      "path": "posts/favorite-albums-2020/index.qmd",
+      "date": "2020-12-30",
+      "category": "music",
+      "source": "https://taoprajjwal.notion.site/My-favorite-albums-of-2020-f09e7d70f05943b1b5fdba463bfdce4d",
+      "text_blocks": 14,
+      "images": 0,
+      "body_sha256": "687a4b7fd9362131b5da38e8ce5af782d14c4cabfb17f65c12cd3283d3981385"
+    },
+    {
+      "title": "A guide to NBA visualization using Python and NBAgrapher",
+      "path": "posts/nba-visualization/index.qmd",
+      "date": "2020-01-19",
+      "category": "sports",
+      "source": "https://taoprajjwal.notion.site/A-guide-to-NBA-visualization-using-Python-and-NBAgrapher-85778adb17524e00b21d8a4dbfb73977",
+      "text_blocks": 23,
+      "images": 3,
+      "body_sha256": "07ce9a24f0feb47ae0cbae74420ab612de7791e57c753979902f55a523db9b3a"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+      "source": "https://taoprajjwal.notion.site/Finite-Sample-Feature-Recovery-and-Gradient-Aligned-Activation-Steering-of-Personas-3da29362d69980a6a57ad6007076681d?pvs=25",
+      "reason": "Excluded at owner request"
+    },
+    {
+      "title": "Geometric Signatures of Steerability in the activation space of language models",
+      "source": "https://taoprajjwal.notion.site/Geometric-Signatures-of-Steerability-in-the-activation-space-of-language-models-33329362d699809eb7cbffd6ce9dbeaa?pvs=25",
+      "reason": "Excluded at owner request"
+    },
+    {
+      "title": "Photos",
+      "source": "https://taoprajjwal.notion.site/Photos-7f165ef7642743fc914d7ec8cfdd12d9?pvs=25",
+      "reason": "Excluded at owner request"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+---
+title: "Knowledge distillation through geometry-aware representational alignment"
+paper-authors: ["Prajjwal Bhattarai", "Mohammad Amjad", "Dmytro Zhylko", "Tuka Alhanai"]
+date: 2025-09-27
+date-format: "YYYY"
+description: "Prajjwal Bhattarai, Mohammad Amjad, Dmytro Zhylko, Tuka Alhanai. arXiv preprint arXiv:2509.25253"
+venue: "arXiv preprint arXiv:2509.25253"
+source-url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:d1gkVwhDpl0C"
+---
+
+[PDF](https://arxiv.org/pdf/2509.25253) · [Paper](https://arxiv.org/abs/2509.25253) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:d1gkVwhDpl0C)
+
+arXiv preprint arXiv:2509.25253.
+
+Related: [earlier class project and report](../../notes/distillation/index.qmd).
+
+<!-- Add an overview, figures, results, code, data, and other project resources here as they become available. Keep assets beside this file. -->

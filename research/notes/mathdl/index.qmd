@@ -1,8 +1,10 @@
 ---
 title: "Notes on Generalization under infinite width regimes"
 description: "Generalization bounds, neural tangent kernels, and the infinite-width limit."
-date: 2026-12-16
 categories: ["theory"]
+aliases:
+  - /posts/mathdl/index.html
+  - /notes-on-generalization-under-infinite-width-regimes.html
 ---
 
 A short(ish) report on a few ways generalization bounds have been computed under a 2-layer ReLU neural network under the infinite width limit, and the Neural Tangent Kernel parameterization (lazy regime). Some discussion of works that use the mean-field parameterization towards the end. Work done as a part of the Mathematics of Deep Learning class at NYU Courant.
@@ -11,4 +13,3 @@ A short(ish) report on a few ways generalization bounds have been computed under
 
 [Read the full report (PDF)](report.pdf)
 
-*Originally shared on Notion; migrated here on 16 December 2026.*

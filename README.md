@@ -1,6 +1,18 @@
-# Prajjwal Bhattarai's research website
+# Prajjwal Bhattarai's website
 
-A minimal Quarto profile, blog, and Artifacts page for <https://taoprajjwal.github.io>, replacing the Notion redirect. Uses only built-in Quarto layouts, listings, and the Cosmo theme. Styling variables live in `custom.scss`.
+A Quarto website at <https://taoprajjwal.github.io>. Uses only Quarto's built-in Solana about layout, listings and Cosmo theme. All styling lives in the SCSS variables in `custom.scss`.
+
+## Structure
+
+- `index.qmd`: short introduction and three latest blog articles.
+- `blog.qmd`: the ten eligible articles imported from the separate Notion blog, sorted by their original dates. Each article has its own `posts/<slug>/index.qmd`, with local images beside it. The Photos entry and the two 2026 research entries are excluded.
+- `research.qmd`: **Research, etc.**, with separate built-in listings for papers and miscellaneous reports.
+- `research/papers/<slug>/index.qmd`: one page per paper, with bibliographic information from Google Scholar and paper/PDF/resource links. Add project descriptions, figures and further resources directly to these pages. Polyphony's supplement is linked under the paper.
+- `research/notes/<slug>/index.qmd`: the four original class reports, with their PDFs and poster. These are research material, separate from the personal blog.
+- `_templates/post/`: an unpublished starter illustrating equations, captions and side-by-side figures. Copy this folder into `posts/`, edit the metadata, and remove `draft: true` when ready.
+- `content-migration.json`: source inventory, original dates and exclusions for auditing the import.
+
+The design takes inspiration from <https://jmgirard.com/> and uses the requested palette: `#000505`, `#3b3355`, `#5d5d81`, `#bfcde0`, `#fefcfd`. The original brief's variable-only styling and built-in layout constraints are retained.
 
 ## Preview
 
@@ -13,32 +25,26 @@ quarto preview
 
 The preparation environment has Quarto at `/Users/pb2276/.local/opt/quarto-1.11.9/bin/quarto` if it is not on your PATH.
 
-`index.qmd` contains the minimal home page, `profile.jpg` is the portrait, `blog.qmd` lists posts, and `artifacts.qmd` links the local reports and poster. The four former Notion pages are now blog posts, each with the original introduction and its original PDF report next to the source file. Dates explicitly mark the migration rather than claiming original publication dates. The portrait, introductions and reports come from the existing public Notion site, with permission. The home page intentionally omits the longer bio and research background.
+## Writing and research updates
+
+For a post, create `posts/YYYY-MM-DD-title/index.qmd` with `title`, `date`, and `categories`. Put exported PNG/SVG figures beside the post. Plain fenced code examples do not execute. The blog feed is `blog.xml`; it contains personal blog articles only.
+
+For a paper, copy an existing `research/papers/<slug>/` folder. Update `title`, `paper-authors`, `date`, `description`, `venue`, and links. `description` is the short citation displayed in the paper list; full bibliographic details belong on the individual page. The existing paper pages have an HTML comment marking where to add future overview, results and resources; there are no public placeholder sections.
+
+Both content areas set `execute.freeze: true`. Keep research code in its own repository. If executable cells are introduced later, render the individual page locally and commit `_freeze/` so GitHub can reuse its outputs.
+
+Quarto aliases preserve `/artifacts.html`, the previous four `/posts/<report>/` URLs, and older report paths after the research reorganisation.
 
 ## Publish
 
-GitHub Pages serves the generated site from `gh-pages`. A push to `main` triggers **Quarto Publish**, which renders the source and updates that branch. Generated files stay out of the source branch. Quarto 1.11.9 detects this destination from the Git remote and existing `gh-pages` branch; no `_publish.yml` is needed. Adding the same destination there would create duplicate publish targets.
+Push source changes to `main`. **Quarto Publish** renders the site and updates the `gh-pages` branch; GitHub Pages serves that generated branch. `/_site/` and `/.quarto/` remain ignored.
 
-The first publish replaced the Notion redirect on 16 December 2026 using the existing authenticated SSH remote. The old redirect and previous generated site remain in Git history (`f23ddc0` on `gh-pages`).
+Quarto 1.11.9 detects the destination from the Git remote and existing `gh-pages` branch. No `_publish.yml` is required; duplicating that detected target in a publish file creates ambiguous destinations.
 
-For a manual publish, run:
+For a manual publish:
 
 ```sh
 quarto publish gh-pages --no-browser
 ```
 
-The [Actions page](https://github.com/taoprajjwal/taoprajjwal.github.io/actions) shows builds. Repository [Pages settings](https://github.com/taoprajjwal/taoprajjwal.github.io/settings/pages) should use **Deploy from a branch**, **gh-pages**, **/ (root)**. The publish job declares its required `contents: write` permission.
-
-See [Quarto's GitHub Pages guide](https://quarto.org/docs/publishing/github-pages.html) for more.
-
-## Write a post
-
-Create `posts/YYYY-MM-DD-title/index.qmd` with YAML `title`, `date`, and `categories`. Keep its figures in the same folder and reference them by filename. The draft sample in `posts/2026-12-16-hello/` demonstrates equations, cross-references, captions and two-panel figures; delete it after writing the first real post.
-
-Run `quarto preview`, then commit and push source changes to `main`. `draft: true` excludes a post from published listings and search. The RSS feed is `blog.xml`.
-
-Shared post metadata sets `execute.freeze: true`. Prefer plain Markdown and figures exported from a separate research repository. If you later add executable cells, render the specific post locally and commit `_freeze/` so GitHub can reuse its outputs. Keep `/_site/` and `/.quarto/` ignored.
-
-## Optional custom domain
-
-Add a root `CNAME` file before publishing and configure DNS according to Quarto's guide. No custom domain is configured here.
+See [Actions](https://github.com/taoprajjwal/taoprajjwal.github.io/actions) for builds and [Quarto's publishing guide](https://quarto.org/docs/publishing/github-pages.html) for hosting details.

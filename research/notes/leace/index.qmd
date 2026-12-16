@@ -1,8 +1,9 @@
 ---
 title: "How good is LEACE for fairness"
 description: "Benchmarking concept erasure for intersectional bias in language model embeddings."
-date: 2026-12-16
 categories: ["fairness"]
+aliases:
+  - /posts/leace/index.html
 ---
 
 A report written as a part of the Fair & Ethical Machine Learning class at NYU Courant. LEACE ([Belrose, et al.](https://arxiv.org/pdf/2306.03819)) proposed a closed form linear optimization problem that does not require any gradient computations for debiasing model embeddings across model types and sizes. Any closed-form methods are rare in today's state of the art models, so we were interested in benchmarking LEACE, with a focus on debiasing results in a realistic natural language processing setting. We also wanted to focus on scenarios where debiasing needs to be done across multiple (intersectional) identity axes. We find that LEACE does a good job with the type of intersectional bias where groups are more distant than they should be, yet worse with the type of bias where groups are closer than they should be.
@@ -11,4 +12,3 @@ A report written as a part of the Fair & Ethical Machine Learning class at NYU C
 
 [Read the full report (PDF)](report.pdf) · [View the poster (PDF)](poster.pdf)
 
-*Originally shared on Notion; migrated here on 16 December 2026.*

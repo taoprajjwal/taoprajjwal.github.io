@@ -1,0 +1,71 @@
+---
+title: "Reviewing beans"
+description: "The beans I consume, how I brew them, and my thoughts on each."
+date: 2024-11-10
+categories: ["random"]
+source-url: "https://taoprajjwal.notion.site/Reviewing-beans-f6949bbf5b87412483626e04cb201ac5"
+---
+
+The (incomplete) list of beans I consume and my thoughts on each. Started from ~2024
+
+## Preferences, grinding & brewing recipe
+
+I try to buy beans instead of grounds wherever I can. I used to have a [Javapresse manual hand grinder](https://www.javapresse.com/products/coffee-grinder), with a grind size of around 4-6 clicks. I have since (from Aug 2024) switched to a [Kingrinder K6](https://www.kingrinder.com/) and I grind mostly around 85 clicks.
+
+My daily coffee driver is the [Aeropress Go](https://aeropress.com/products/aeropress-go-travel-coffee-press). For each bean, I experiment between the inverted method and the regular method, although I tend to prefer the inverted method largely these days. For the inverted method, I use about 130 ml of water with 15g ground coffee, while for the regular method, I use 15g of coffee with 220 ml of water. I add another 120-130ml of water after pressing on the inverted method; I don’t add water after brewing in the regular method. The water temperature is usually between 90–95 degrees (I adjust this frequently based on how much bitterness I want). I pour this water, stir for 10 seconds, then gently shake after 1:20 (put the paper filter and flip it the right way for the inverted method), and plunge for 30s at 2:00. I plunge all the way down (through the air noises). Finally, I usually do-not add sugar or milk, unless it is too bitter for me.
+
+I like my coffee with a bunch of bright, fruity and acidic tastes, although I can appreciate a nicely done dark roast once in a while. Like most of my other rankings in this site, the rankings are based purely on vibes and my tastes; I am not at all trying to be impartial and objective.
+
+## 2024
+
+### Nov 10
+
+**3/10. ** Hate to hate on one of the most popular Nepali coffee here but this batch of Belizi did not do it for me. Got this in late July (the bag tells me it was roasted in May) and it absolutely sucked. So much so that this was my backup bean, the one I have when I just need the caffeine hit and don’t care about the taste. It had no flavor and I could not get it to not be bitter at all. It’s kinda weird because I’ve made good cups of Belizi before. Maybe I just got a bad bag?
+
+### Nov 2
+
+![Regalia Cecilio Aguilar. Bought from Black Fox in NYC](image-01.png){fig-alt="Regalia Cecilio Aguilar. Bought from Black Fox in NYC" width=55% loading=lazy}
+
+**8.5/10 **Loved this one, not as fruity as the beans I usually love but there was a ton of variety in the cup, which made the drinking experience a lot more enjoyable. The date notes were totally new to me and kinda amazing, especially towards the ends of a cup. Totally recommend!
+
+### Sept 16
+
+![Nuwa Coffe Light Roast](image-02.png){fig-alt="Nuwa Coffe Light Roast" width=55% loading=lazy}
+
+**7/10. **Finally got done with a 1kg of light roasts from Nuwa that I got when I was back home in the summer. They’re one of the best roasters based in the Kathmandu valley in my experience, although they can be a bit inconsistent. I got a big batch this time and used it over a course of ~1.5 months. There’s something different about Nepali light roasts that I feel is very interesting. There’s a tinge of fruity flavor, but not as sharp as some of the other ones. Still smells pretty good though!
+
+### Aug 20
+
+![](image-03.png){fig-alt="Reviewing beans — illustration 3" width=55% loading=lazy}
+
+**5/10** This was roasted slightly darker than my usual taste. I feel like this would have connected with me better if I was better at brewing dark roasts. Had a unique aftertaste that I think grew on me over time. Good beans if you ever feel an itch for some darker roasts.
+
+### Aug 6/ July 14/ June 17
+
+![Blacksmith Indoensian Anaerobic](image-04.png){fig-alt="Blacksmith Indoensian Anaerobic" width=55% loading=lazy}
+
+**8.5/10. **My standout fave from Blacksmith this summer. Felt fresh, flavorful and weirdly unique (in a good way). The smells were amazing very morning, to the extent that my dad (who is an instant-coffee head through and through), was compelled to give it a try. This was the first anaerobic processed beans I’ve had, and I’m not sure how much this added to the feeling of uniqueness.
+
+### July 2
+
+![Blacksmith Ethiopian](image-05.png){fig-alt="Blacksmith Ethiopian" width=55% loading=lazy}
+
+**7/10. **Classic Ethiopian with all the classic tastes. Feels good to go back to the classics once in a while.
+
+### June 2
+
+![Blacksmith Burundi](image-06.png){fig-alt="Blacksmith Burundi" width=55% loading=lazy}
+
+**4/10. **Did not vibe with it as much I as thought I would. Felt kinda underextracted even when steeping times were in the 2:30s. The flavor notes being too many things should’ve been an indicator.
+
+### April 7
+
+Kenyan Gesha from Black Fox. Forgot to take a picture :(
+
+**9/10**. Amazing floral taste, had some sweetness and the texture was rich and full bodied. Took me a while to make it work on the aero press (had to let it steep until 2:30). It was my first Geisha; I get the hype now
+
+### Feb 12/ March 17/ April 29
+
+![Target Ethiopian Light Roast](image-07.png){fig-alt="Target Ethiopian Light Roast" width=55% loading=lazy}
+
+**4/10. **Sometimes you get lazy and just want to get something cheap that gets the job done. For a mass market pre-ground coffee, this is surprisingly good. The cups were somewhat unpredictable, but once in a while I was pleasantly surprised by the taste.

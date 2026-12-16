@@ -3,20 +3,36 @@ title: "Prajjwal Bhattarai"
 image: profile.jpg
 image-alt: "Portrait of Prajjwal Bhattarai"
 about:
-  template: jolla
-  image-shape: round
-  image-width: 9em
-  links:
-    - text: Blog
-      href: blog.qmd
-    - text: Artifacts
-      href: artifacts.qmd
-    - icon: github
-      text: GitHub
-      href: https://github.com/taoprajjwal
-    - icon: mortarboard
-      text: Scholar
-      href: https://scholar.google.com/citations?user=NFX0K7sAAAAJ
+  id: intro
+  template: solana
+  image-shape: rounded
+  image-width: 12em
+listing:
+  id: recent-writing
+  contents: posts
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  max-items: 3
+  date-format: "MMM YYYY"
+  categories: false
+  page-size: 3
+page-layout: full
 ---
 
-Machine learning, representation geometry, and signal processing.
+::: {#intro}
+I work on machine learning, representation geometry, and language models.
+
+[Research, etc.](research.qmd) · [Blog](blog.qmd) · [GitHub](https://github.com/taoprajjwal) · [Scholar](https://scholar.google.com/citations?user=NFX0K7sAAAAJ)
+:::
+
+## Research, etc.
+
+[Papers, reports, and miscellaneous projects](research.qmd) — work on language models, representational alignment, and more.
+
+## Latest writing
+
+::: {#recent-writing}
+:::
+
+[Browse all articles →](blog.qmd)

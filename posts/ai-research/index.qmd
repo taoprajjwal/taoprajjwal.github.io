@@ -1,0 +1,11 @@
+---
+title: "I wrote about AI research"
+description: "A piece for the Gazelle on the epistemology of AI research."
+date: 2022-05-09
+categories: ["writing"]
+source-url: "https://taoprajjwal.notion.site/I-wrote-about-AI-research-73eaf518b4564c66a9ee175d1253ee14"
+---
+
+After four years of saying I’ll do it, I wrote a piece for [the Gazelle](https://www.thegazelle.org/), the student publication at NYU Abu Dhabi. In the article, I talk about and critique the current epistemology of research in deep learning and the problems it can cause. Give it a read!
+
+[https://www.thegazelle.org/issue/228/ai-research-transparency-problem](https://www.thegazelle.org/issue/228/ai-research-transparency-problem)

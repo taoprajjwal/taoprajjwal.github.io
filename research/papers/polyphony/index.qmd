@@ -1,0 +1,15 @@
+---
+title: "Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning"
+paper-authors: ["Hao Zheng", "Hu Wang", "Tiantian Zheng", "Prajjwal Bhattarai", "Tuka Alhanai"]
+date: 2026-05-29
+date-format: "YYYY"
+description: "Hao Zheng, Hu Wang, Tiantian Zheng, Prajjwal Bhattarai, Tuka Alhanai. arXiv preprint arXiv:2605.31115"
+venue: "arXiv preprint arXiv:2605.31115"
+source-url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:IjCSPb-OGe4C"
+---
+
+[PDF](https://arxiv.org/pdf/2605.31115) · [Paper](https://arxiv.org/abs/2605.31115) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:IjCSPb-OGe4C) · [Code](https://github.com/x-labs-xyz/Polyphony-Dual-hand-Action-Segmentation) · [Supplementary material on Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:UeHWp8X0CEIC)
+
+arXiv preprint arXiv:2605.31115.
+
+<!-- Add an overview, figures, results, code, data, and other project resources here as they become available. Keep assets beside this file. -->

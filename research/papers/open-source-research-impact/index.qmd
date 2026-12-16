@@ -1,0 +1,15 @@
+---
+title: "Open-source code repository attributes predict impact of computer science research"
+paper-authors: ["Prajjwal Bhattarai", "Mohammed Ghassemi", "Tuka Alhanai"]
+date: 2022-06-20
+date-format: "YYYY"
+description: "Prajjwal Bhattarai, Mohammed Ghassemi, Tuka Alhanai. JCDL 2022"
+venue: "Proceedings of the 22nd ACM/IEEE joint conference on digital libraries"
+source-url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:u5HHmVD_uO8C"
+---
+
+[PDF](https://dl.acm.org/doi/pdf/10.1145/3529372.3530927) · [Paper](https://dl.acm.org/doi/abs/10.1145/3529372.3530927) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NFX0K7sAAAAJ&citation_for_view=NFX0K7sAAAAJ:u5HHmVD_uO8C)
+
+Proceedings of the 22nd ACM/IEEE joint conference on digital libraries. Pages 1-7.
+
+<!-- Add an overview, figures, results, code, data, and other project resources here as they become available. Keep assets beside this file. -->

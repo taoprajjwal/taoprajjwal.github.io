@@ -1,8 +1,10 @@
 ---
 title: "Representational Geometry Aware Knowledge Distillation"
 description: "Combining shape metrics and KL divergence for knowledge distillation."
-date: 2026-12-16
 categories: ["representation geometry"]
+aliases:
+  - /posts/distillation/index.html
+  - /representational-geometry-aware-knowledge-distillation.html
 ---
 
 ## Background
@@ -13,4 +15,7 @@ The core idea of this project was to replace the classical probabilistic diverge
 
 [Read the full report (PDF)](report.pdf)
 
-*Originally shared on Notion; migrated here on 16 December 2026.*
+
+## Related paper
+
+[Knowledge distillation through geometry-aware representational alignment](../../papers/geometry-aware-distillation/index.qmd).

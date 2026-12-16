@@ -4,19 +4,28 @@ project:
 website:
   title: "Prajjwal Bhattarai"
   site-url: https://taoprajjwal.github.io
-  description: "Research notes on machine learning, signal processing and computational social science."
+  description: "Machine learning research, notes, and occasional writing by Prajjwal Bhattarai."
   navbar:
     right:
+      - text: Research, etc.
+        href: research.qmd
       - text: Blog
         href: blog.qmd
-      - text: Artifacts
-        href: artifacts.qmd
       - icon: github
         href: https://github.com/taoprajjwal
         aria-label: GitHub
       - icon: rss
         href: blog.xml
         aria-label: RSS feed
+  page-footer:
+    left: "Prajjwal Bhattarai"
+    right:
+      - text: Scholar
+        href: https://scholar.google.com/citations?user=NFX0K7sAAAAJ
+      - text: GitHub
+        href: https://github.com/taoprajjwal
+      - text: RSS
+        href: blog.xml
 
 format:
   html:
